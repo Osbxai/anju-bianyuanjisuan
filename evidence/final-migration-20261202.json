@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "finalProject": "/Users/jiayi/Documents/ChatGPT/边缘计算/安居边缘AI",
+  "migration": {
+    "configAndVaultKey": true,
+    "env": true,
+    "sqliteDatabases": 5,
+    "sessions": true,
+    "privateFilesExcludedFromSource": true
+  },
+  "checks": {
+    "pythonTests": 240,
+    "httpRequests": 85,
+    "bunTests": 12,
+    "nodeTests": 10,
+    "defaultAcceptance": "passed",
+    "liveModelToolLoop": "passed",
+    "liveVisualModel": "passed",
+    "portableRelease": "passed",
+    "videoAlarm": "passed",
+    "virtualAlarmReceipts": 4
+  },
+  "limits": [
+    "Virtual actuator, not physical hardware",
+    "Independent Windows executable not verified",
+    "This is not certification of every guide requirement"
+  ],
+  "courseIntegration": {
+    "teacherSourceScenes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "passed",
+    "sourceGatewayProcess": true,
+    "generatedSdk": true,
+    "broker": "real EMQX TCP",
+    "model": "live configured model",
+    "device": "virtual",
+    "physicalExecutionVerified": false,
+    "timerWallSeconds": 64.16,
+    "timerRunStatus": "completed",
+    "packaging": "not invoked",
+    "operatorStateModified": false
+  }
+}

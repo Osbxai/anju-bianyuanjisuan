@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "literalChecklistItems": 126,
+  "status": "not_all_requirements_certified",
+  "fix": "Worker executes queued deviceSpec through thread-local snapshot without overwriting current product",
+  "regression": "tests/test_cloud_worker.py test_contract_edit_does_not_change_queued_worker_snapshot passed",
+  "cloudIntegration": "PostgreSQL independent worker, two-stage scene and live model passed",
+  "remaining": [
+    "Editor actual save action not re-observed this run; formatter extensions and configuration verified",
+    "Windows exe is dated before latest source fixes; current Windows source run is peer confirmed, current Mac native core binary independently verified",
+    "Some of 126 checklist entries remain test-mapped rather than independently replayed assertions"
+  ],
+  "externalBlock": "UTM Windows QEMU guest agent not running or installed; exec returned OSStatus -2700",
+  "oldProjectDeleted": false,
+  "sourceSha256": {
+    "device_agent/device_service.py": "2671e2c5a8413761e763ae1a8bd92da3b68b8347f1fa792665179cfc81139a33",
+    "device_agent/cloud_worker.py": "c3cf504f34b7ffd686f187e72daec3f6832ef653d4e3d54e02330201999c68ab",
+    "tests/test_cloud_worker.py": "7c9f7ce753fd763107e60c8ee37805028c04fca2c24f6060d68b2ac06338f641"
+  },
+  "latestFullAcceptanceExitCode": 1,
+  "failedCheck": "scripts/check_live_visual.py image-only random challenge mismatch",
+  "browserConsole": "passed",
+  "browserCamera": "passed synthetic camera",
+  "realBgeSemanticCache": "passed",
+  "nativeWindowsArtifact": {
+    "exists": true,
+    "format": "PE32+ Windows x64",
+    "sha256": "faf665aadc116968be37a8ba85861d63d1a6da93a8ad462673d0673f22879217",
+    "executionVerifiedThisRun": false,
+    "currentManifestEntry": false
+  },
+  "windowsPeerEvidence": "evidence/windows-peer-verification-20261202.json",
+  "feishuVerification": "evidence/feishu-config-verification-20261202.json",
+  "visionBrowser": "evidence/live-browser-vision-20261202.json",
+  "containerAudit": "evidence/container-specific-audit-20261202.json",
+  "freshStateAssertions": "evidence/fresh-state-guide-assertions-20261202.json",
+  "nativeMacCoreRelease": "evidence/native-release-20261202.json",
+  "cloudSnapshot": "fixed and passed test_runtime_snapshot_keeps_model_and_permissions_after_queue_edit; encrypted snapshots and PostgreSQL idempotency passed",
+  "currentlyReproducedBusinessFailures": []
+}

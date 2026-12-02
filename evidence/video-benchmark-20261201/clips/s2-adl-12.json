@@ -1,0 +1,485 @@
+{
+  "id": "s2-adl-12",
+  "subject": 2,
+  "path": "Subject 2/ADL/12.mp4",
+  "targetFall": false,
+  "activityTags": [
+    "normal_activity",
+    "lying_down"
+  ],
+  "description": "Going to bed and sleeping (belly facing downwards)",
+  "authorClasses": "Sleeping[3 to 7]; Standing[0 to 0.1]",
+  "fallIntervalsSeconds": [],
+  "labelSource": "gmd-labels/s2-ADL.csv",
+  "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/12.mp4",
+  "gitBlobSha1": "aa83cc15559687e49c40afad920949be7befa61d",
+  "synthetic": false,
+  "sha256": "24559694cceadbcf1bb34f217967c233e412b97e25f9dd9be3f733f4e16067df",
+  "durationSeconds": 7.601533333333333,
+  "videoFps": 29.862396183226192,
+  "effectiveSampleFps": 9.954132061075397,
+  "sampleCount": 76,
+  "unknownSamples": 0,
+  "alarmSeconds": [
+    4.2194
+  ],
+  "alarmsBeforeAuthorFallStart": [],
+  "samples": [
+    {
+      "mediaSeconds": 0.0,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.1005,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.2009,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.3014,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.4018,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.5023,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.6028,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.7032,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.8037,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.9041,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.0046,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.1051,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.2055,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.306,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 1.4065,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.5069,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.6074,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.7078,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.8083,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.9088,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.0092,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.1097,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.2101,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.3106,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.4111,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.5115,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.612,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.7124,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.8129,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.9134,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.0138,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.1143,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.2147,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.3152,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.4157,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.5161,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.6166,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.717,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.8175,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.918,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.0184,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.1189,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.2194,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.3198,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 4.4203,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.5207,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.6212,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.7217,
+      "posture": "upright",
+      "topic": "normal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.8221,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.9226,
+      "posture": "horizontal",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.023,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.1235,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.224,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.3244,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.4249,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.5253,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.6258,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.7263,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.8267,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.9272,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.0276,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.1281,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.2286,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.329,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.4295,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.53,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.6304,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.7309,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 6.8313,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.9318,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 7.0323,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 7.1327,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 7.2332,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 7.3336,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 7.4341,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 7.5346,
+      "posture": "horizontal",
+      "topic": "fall",
+      "people": 1
+    }
+  ]
+}

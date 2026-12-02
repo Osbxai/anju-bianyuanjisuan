@@ -1,0 +1,966 @@
+[
+  {
+    "test": "test_a2a_tools.CollaborationToolTest.test_model_can_delegate_and_observe_reply",
+    "status": "passed"
+  },
+  {
+    "test": "test_action_analysis.ActionTests.test_multiple_people_supported",
+    "status": "passed"
+  },
+  {
+    "test": "test_action_analysis.ActionTests.test_occlusion_not_negative",
+    "status": "passed"
+  },
+  {
+    "test": "test_action_analysis.ActionTests.test_raise_each_hand_and_both",
+    "status": "passed"
+  },
+  {
+    "test": "test_action_analysis.ActionTests.test_visible_lowered_hands",
+    "status": "passed"
+  },
+  {
+    "test": "test_admission.AdmissionTests.test_cycles_disable_only_members_and_dependants",
+    "status": "passed"
+  },
+  {
+    "test": "test_admission.AdmissionTests.test_revision_and_disabled_gate",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_changed_tools_discard_old_conversation",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_corrupt_saved_history_is_discarded_without_breaking_new_turn",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_iteration_budget_is_configurable_and_stops_a_tool_loop",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_model_tool_result_loop_and_scope",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_retry_scope_prevents_repeating_an_already_successful_device_effect",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_truncated_history_starts_with_complete_turn",
+    "status": "passed"
+  },
+  {
+    "test": "test_agent_runtime.AgentTests.test_truncated_model_output_is_rejected_before_tool_execution",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_all_condition_operators_reject_incompatible_types",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_all_five_trigger_kinds_and_event_fields",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_conditions",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_delete_device_clears_only_its_trigger_interval",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_desired_state_action_does_not_execute_device_command",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_invalid_workflow_shape_is_rejected_before_persistence",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_trigger_interval_survives_restart_and_isolates_devices",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_workflow_persistence_dedupe_and_exact_device",
+    "status": "passed"
+  },
+  {
+    "test": "test_automation.AutomationTests.test_workflow_running_record_is_recovered_after_process_crash",
+    "status": "passed"
+  },
+  {
+    "test": "test_browser_warmup.BrowserWarmupTests.test_prepare_is_cached_and_never_advances_observation_evidence",
+    "status": "passed"
+  },
+  {
+    "test": "test_camera_source.CameraTests.test_camera_read_failure_not_eof",
+    "status": "passed"
+  },
+  {
+    "test": "test_camera_source.CameraTests.test_early_close_releases",
+    "status": "passed"
+  },
+  {
+    "test": "test_camera_source.CameraTests.test_open_failure_releases",
+    "status": "passed"
+  },
+  {
+    "test": "test_camera_source.CameraTests.test_video_eof_and_real_frame_dimensions",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_automation_tools_preserve_device_scope_and_permission_snapshot",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_command_enum_does_not_restrict_knowledge_or_memory_queries",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_history_memory_and_desired_state_tools_are_scoped",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_invalid_skill_fails_with_path_and_missing_dependency_is_diagnosed",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_memory_scoped_and_unknown_args_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_skill_resource_cannot_escape_directory_or_follow_escape_symlink",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_skill_resource_obeys_active_skill_whitelist",
+    "status": "passed"
+  },
+  {
+    "test": "test_capabilities.CapabilityTests.test_skills_require_real_tools",
+    "status": "passed"
+  },
+  {
+    "test": "test_care_telemetry.CareTelemetryTests.test_recent_ordered_summary_preserves_state_and_excludes_keypoints",
+    "status": "passed"
+  },
+  {
+    "test": "test_channel_metrics.ChannelMetricTests.test_fixed_series_and_thread_safe_counts",
+    "status": "passed"
+  },
+  {
+    "test": "test_channel_metrics.ChannelMetricTests.test_invalid_mqtt_payloads_increment_real_channel_failure_counter",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_contract_edit_does_not_change_queued_worker_snapshot",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_maintenance_runs_periodically_without_sleeping_in_test",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_no_work_has_no_model_call",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_review_worker_retrieves_real_local_knowledge_without_device_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_standalone_review_can_retrieve_knowledge_but_cannot_expand_permissions",
+    "status": "passed"
+  },
+  {
+    "test": "test_cloud_worker.CloudWorkerTests.test_worker_executes_pinned_scope_and_settles_owned_run",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_abstention_and_candidate_count_boundaries",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_loop_is_stopped_before_second_effect",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_missing_parameter_error_names_the_field",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_missing_probability_is_rejected_before_any_command_is_written",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_permission_filtered_candidates_cannot_execute_forbidden_command",
+    "status": "passed"
+  },
+  {
+    "test": "test_command_planner.PlannerTests.test_unconfigured_model_returns_503_without_steps",
+    "status": "passed"
+  },
+  {
+    "test": "test_config_api.ConfigurationApiTests.test_configuration_auth_redaction_conflicts_validation_and_methods",
+    "status": "passed"
+  },
+  {
+    "test": "test_console_auth.ConsoleAuthTests.test_enrollment_session_and_revocation_across_routes",
+    "status": "passed"
+  },
+  {
+    "test": "test_demo.DemoReadinessTests.test_both_database_and_mqtt_must_be_ready",
+    "status": "passed"
+  },
+  {
+    "test": "test_demo.DemoReadinessTests.test_http_ready_does_not_hide_a_disconnected_broker",
+    "status": "passed"
+  },
+  {
+    "test": "test_demo.DemoReadinessTests.test_invalid_or_unreachable_health_is_not_ready",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_contract.SpecTests.test_all_seven_types_and_three_event_kinds_round_trip",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_contract.SpecTests.test_bool_enum_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_contract.SpecTests.test_defaults_checked",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_contract.SpecTests.test_dynamic_tools",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_contract.SpecTests.test_old_alias",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_jobs.DeviceJobTests.test_deny_changed_model_revoked_permission_and_cancel_never_execute",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_jobs.DeviceJobTests.test_explicit_approval_executes_scoped_declared_steps_once_with_progress",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_jobs.DeviceJobTests.test_failed_step_stops_later_effects_and_workflow_only_requests_approval",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_jobs.DeviceJobTests.test_model_validation_and_job_restart_do_not_replay_commands",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_jobs.DeviceJobTests.test_turn_policy_cannot_sneak_commands_through_job_and_scope_delete_cleans_jobs",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_sdk.SdkTests.test_four_runtime_skeletons_cache_expiry_and_model_invalidation",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_sdk.SdkTests.test_sdk_is_standalone_and_product_text_cannot_become_code",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_invalid_input_never_executes",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_invalid_or_future_observation_time_never_becomes_fresh",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_mismatched_response_fails",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_receipt_and_idempotency",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_receipt_keeps_transition_order_when_clock_ties_or_reverses",
+    "status": "passed"
+  },
+  {
+    "test": "test_device_service.DeviceTests.test_timeout_is_not_success",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_ai.EdgeRiskModelTest.test_fall_event_is_high_risk",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_ai.EdgeRiskModelTest.test_normal_event_is_low_risk",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_ai.EdgeRiskModelTest.test_smoke_event_is_high_risk",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_continuous_abnormality_opens_only_once",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_fault_recovery_keeps_active_incident_identity",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_long_gap_is_not_continuous_clearance",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_long_gap_is_not_continuous_confirmation",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_observation_loss_is_not_resolution",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_restart_retains_incident_and_unsent_messages",
+    "status": "passed"
+  },
+  {
+    "test": "test_edge_runtime.RuntimeTests.test_transient_normal_does_not_resolve",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_log.EventLogTests.test_bounds_redaction_rotation_and_failure_isolation",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_log.EventLogTests.test_failure_and_drop_thresholds_are_fatal_and_io_wait_is_bounded",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_actual_http_routes_require_login_and_resume_without_duplicate_events",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_ambiguous_device_aliases_are_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_chat_aliases_and_broadcast_have_same_scope_and_do_not_repeat_model",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_device_events_are_transactional_scoped_and_cursor_resumable",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_expired_events_are_not_replayed_before_cleanup_runs",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_journal_is_bounded_during_writes_before_periodic_cleanup",
+    "status": "passed"
+  },
+  {
+    "test": "test_event_streams.BroadcastTests.test_timer_start_and_completion_are_distinct_and_old_replay_is_cleaned",
+    "status": "passed"
+  },
+  {
+    "test": "test_feishu_channel.FeishuTests.test_binding_validation_and_unbound_messages_have_no_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_feishu_channel.FeishuTests.test_delivery_retry_reuses_answer_without_repeating_device_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_feishu_channel.FeishuTests.test_duplicate_messages_do_not_repeat_model_or_delivery",
+    "status": "passed"
+  },
+  {
+    "test": "test_feishu_channel.FeishuTests.test_restart_recovers_running_state_without_reexecuting_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_feishu_channel.FeishuTests.test_slow_message_does_not_block_intake_and_queue_is_bounded",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_agent_policy_filters_calls_and_preserves_receipts",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_all_graph_invariants_are_checked_before_save",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_cycle_is_rejected_before_persistence",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_event_template",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_model_failure_abstains_and_duplicate_deliveries_reuse_run",
+    "status": "passed"
+  },
+  {
+    "test": "test_flow.FlowTest.test_switch_modes_and_join_arrival_semantics",
+    "status": "passed"
+  },
+  {
+    "test": "test_frame_store.FramesTest.test_session_limit_reads_expiry_and_clear",
+    "status": "passed"
+  },
+  {
+    "test": "test_gateway.GatewayTests.test_nonstream_chat_returns_complete_json",
+    "status": "passed"
+  },
+  {
+    "test": "test_gateway.GatewayTests.test_probes_separate_liveness_database_readiness_and_optional_mqtt",
+    "status": "passed"
+  },
+  {
+    "test": "test_gateway.GatewayTests.test_same_port_serves_ui_health_products_and_skills",
+    "status": "passed"
+  },
+  {
+    "test": "test_gateway_lifecycle.GatewayLifecycleTests.test_log_sink_fatal_threshold_stops_gateway_and_closes_database",
+    "status": "passed"
+  },
+  {
+    "test": "test_gateway_lifecycle.GatewayLifecycleTests.test_state_directory_and_sigterm_checkpoint",
+    "status": "passed"
+  },
+  {
+    "test": "test_knowledge_rag.KnowledgeRAGTest.test_capability_executes_search_knowledge",
+    "status": "passed"
+  },
+  {
+    "test": "test_knowledge_rag.KnowledgeRAGTest.test_search_retrieves_fall_and_smoke_protocols",
+    "status": "passed"
+  },
+  {
+    "test": "test_local_speech.LocalSpeechPlatformTests.test_cancelled_speech_starts_no_process",
+    "status": "passed"
+  },
+  {
+    "test": "test_local_speech.LocalSpeechPlatformTests.test_windows_missing_voice_has_clear_error",
+    "status": "passed"
+  },
+  {
+    "test": "test_local_speech.LocalSpeechPlatformTests.test_windows_writes_native_pcm_without_shell_text_or_ffmpeg",
+    "status": "passed"
+  },
+  {
+    "test": "test_local_status.LocalStatusTests.test_local_read_reports_real_scoped_evidence_without_model_or_effect",
+    "status": "passed"
+  },
+  {
+    "test": "test_local_status.LocalStatusTests.test_negation_effects_missing_scope_cancellation_and_policy_are_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_model_stream.ModelStreamTests.test_final_usage_chunk_preserves_request_id_for_accounting",
+    "status": "passed"
+  },
+  {
+    "test": "test_model_stream.ModelStreamTests.test_interrupt_unblocks_a_stream_waiting_for_the_provider",
+    "status": "passed"
+  },
+  {
+    "test": "test_model_stream.ModelStreamTests.test_missing_completion_or_truncation_never_yields_executable_answer",
+    "status": "passed"
+  },
+  {
+    "test": "test_model_stream.ModelStreamTests.test_text_is_emitted_before_completion_and_tool_arguments_assemble",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_chat.MqttChatTests.test_durable_chat_replays_cached_reply_without_repeating_agent",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_contract.TopicContractTests.test_all_ten_templates_round_trip_and_wildcard",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_contract.TopicContractTests.test_wildcard_and_path_injection_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_bounded_evidence_buffer",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_feedback_is_published_not_fabricated_as_accepted",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_feedback_requires_active_incident",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_no_generated_events",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_replay_cannot_start_twice",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_replay_requires_broker",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_dashboard.MonitorTests.test_resolution_removes_feedback",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_provider.MqttProviderTests.test_command_lifecycle_and_offline_before_publish_are_distinct",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_provider.MqttProviderTests.test_failed_device_receipt_preserves_error_message",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_provider.MqttProviderTests.test_invalid_telemetry_does_not_change_shadow_and_timeouts_are_terminal",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_provider.MqttProviderTests.test_telemetry_auto_registers_deduplicates_and_commands_correlate",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_vision.VisionPublisherTests.test_real_source_records_unique_session_ids_and_closes",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_vision.VisionPublisherTests.test_source_failure_not_replaced_with_replay",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_deadline_survives_restart",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_expired_and_wrong_event_feedback_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_failure_recovers_only_once",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_help_escalates",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_resolved_event_cancels_response_deadline",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_safe_feedback_retains_persistent_risk",
+    "status": "passed"
+  },
+  {
+    "test": "test_mqtt_workflow.WorkflowIntegrationTests.test_timeout_records_failure",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_guard.FreshnessTests.test_duplicate_and_out_of_order_do_not_refresh_watchdog",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_guard.FreshnessTests.test_fresh_input_rearms_watchdog",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_guard.FreshnessTests.test_invalid_room_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_guard.FreshnessTests.test_restart_keeps_watchdog_deadline",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_guard.FreshnessTests.test_stale_future_missing_and_nonfinite_are_history_only",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_validation.ObservationTests.test_camera_failure_not_safe",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_validation.ObservationTests.test_invalid_numeric",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_validation.ObservationTests.test_missing",
+    "status": "passed"
+  },
+  {
+    "test": "test_observation_validation.ObservationTests.test_valid",
+    "status": "passed"
+  },
+  {
+    "test": "test_persistence_lifecycle.PersistenceLifecycleTests.test_cross_product_registration_is_rejected_without_changing_owner",
+    "status": "passed"
+  },
+  {
+    "test": "test_persistence_lifecycle.PersistenceLifecycleTests.test_cursor_stays_consistent_while_events_arrive_and_cleanup_is_bounded",
+    "status": "passed"
+  },
+  {
+    "test": "test_persistence_lifecycle.PersistenceLifecycleTests.test_delete_product_removes_its_automation_but_preserves_other_product",
+    "status": "passed"
+  },
+  {
+    "test": "test_persistence_lifecycle.PersistenceLifecycleTests.test_health_detects_unlinked_database",
+    "status": "passed"
+  },
+  {
+    "test": "test_persistence_lifecycle.PersistenceLifecycleTests.test_same_device_commands_never_overlap",
+    "status": "passed"
+  },
+  {
+    "test": "test_product_catalog.CatalogTests.test_versions_are_immutable_and_tag_pages_are_scoped",
+    "status": "passed"
+  },
+  {
+    "test": "test_prompt_tasks.PromptTaskTests.test_all_five_ephemeral_tasks_have_no_tools_or_side_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_prompt_tasks.PromptTaskTests.test_quick_action_policy_is_bound_on_server_and_idempotency_includes_action",
+    "status": "passed"
+  },
+  {
+    "test": "test_prompt_tasks.PromptTaskTests.test_unsafe_tools_and_tool_calls_are_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_atomic_encrypted_save_conflict_restart_keep_and_clear",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_corrupt_or_undecryptable_configuration_is_fail_closed_and_recoverable",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_home_override_and_explicit_environment_take_precedence",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_nested_integration_credentials_are_encrypted_and_redacted",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_permission_change_applies_to_next_turn_and_cannot_be_expanded_by_caller",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_product_policy_only_narrows_global_and_caller_permissions",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_schema_and_secret_redaction",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_seed_defaults_and_invalid_field_path",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_teacher_model_options_and_urls_are_validated",
+    "status": "passed"
+  },
+  {
+    "test": "test_runtime_config.RuntimeConfigTests.test_worker_reader_observes_atomic_configuration_changes",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_cron_or_semantics_and_dst_gap",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_cron_timezone",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_interval_clamped",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_invalid_schedules_rejected_before_storage_and_tick_is_bounded",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_misfire_skip_catch_up_and_deleted_timer_cannot_resume",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_once_claim_and_failure_audit",
+    "status": "passed"
+  },
+  {
+    "test": "test_schedules.ScheduleTests.test_policy_snapshot_and_bounded_transient_retry",
+    "status": "passed"
+  },
+  {
+    "test": "test_session_files.SessionJournalTests.test_header_history_corruption_rotation_and_scope_cleanup",
+    "status": "passed"
+  },
+  {
+    "test": "test_session_files.SessionJournalTests.test_session_root_symlink_cannot_redirect_journals",
+    "status": "passed"
+  },
+  {
+    "test": "test_session_files.SessionJournalTests.test_skill_changes_or_policy_revocation_rotate_session_context",
+    "status": "passed"
+  },
+  {
+    "test": "test_sso.SsoTests.test_browser_state_mismatch_is_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_sso.SsoTests.test_signed_token_state_nonce_admission_and_replay",
+    "status": "passed"
+  },
+  {
+    "test": "test_streams.StreamTests.test_interrupt_pending_model_prevents_effect_and_resume_replays_once",
+    "status": "passed"
+  },
+  {
+    "test": "test_streams.StreamTests.test_restart_closes_unfinished_stream",
+    "status": "passed"
+  },
+  {
+    "test": "test_streams.StreamTests.test_same_request_key_reuses_running_task_and_conflicting_prompt_is_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_streams.StreamTests.test_shutdown_cancels_worker_before_database_close_and_refuses_new_runs",
+    "status": "passed"
+  },
+  {
+    "test": "test_telegram_channel.TelegramTests.test_binding_deduplication_and_reply",
+    "status": "passed"
+  },
+  {
+    "test": "test_tool_extensions.ExtensionTests.test_device_command_cannot_shadow_a_baseline_tool",
+    "status": "passed"
+  },
+  {
+    "test": "test_tool_extensions.ExtensionTests.test_trusted_extension_schema_scope_and_conflicts",
+    "status": "passed"
+  },
+  {
+    "test": "test_transport_security.TransportSecurityTests.test_https_authenticated_mutation_secure_cookie_and_independent_voice_tls",
+    "status": "passed"
+  },
+  {
+    "test": "test_transport_security.TransportSecurityTests.test_tls_modes_reject_missing_or_partial_certificate_without_fallback",
+    "status": "passed"
+  },
+  {
+    "test": "test_usage.UsageTests.test_configured_cost_dedup_unknown_usage_and_monthly_quota",
+    "status": "passed"
+  },
+  {
+    "test": "test_usage.UsageTests.test_environment_rates_override_configuration_and_unknown_cost_stays_unknown",
+    "status": "passed"
+  },
+  {
+    "test": "test_version.VersionTests.test_metadata_and_version_command_match_without_creating_runtime_state",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_all_unknown_fall_is_still_missed",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_author_timing_wording_and_parenthesis_variants",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_confusion_and_event_denominators_differ",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_no_alarm_on_unknown_negative_is_not_evidence_of_visibility",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_semantic_tags_do_not_relabel_sleep_as_fall",
+    "status": "passed"
+  },
+  {
+    "test": "test_video_benchmark.VideoBenchmarkTests.test_undefined_denominators_are_null",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_distant_people_never_share_horizontal_evidence",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_horizontal_requires_temporal_evidence",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_keypoint_geometry",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_missing_model_fails_before_loading_dependencies",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_multi_person_posture_tracker",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_no_person_cannot_mean_normal",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_occluded_and_nan_are_unknown",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_source_calls_model_and_closes_on_failure",
+    "status": "passed"
+  },
+  {
+    "test": "test_vision_input.VisionTests.test_tracker_handles_detection_order_change",
+    "status": "passed"
+  },
+  {
+    "test": "test_visual_context.VisualContextTests.test_agent_tool_is_contextual_policy_filtered_and_frames_clear_on_success_or_failure",
+    "status": "passed"
+  },
+  {
+    "test": "test_visual_context.VisualContextTests.test_model_cannot_propose_effects",
+    "status": "passed"
+  },
+  {
+    "test": "test_visual_context.VisualContextTests.test_owned_frames_only_transient_multimodal_call_and_no_tools",
+    "status": "passed"
+  },
+  {
+    "test": "test_visual_context.VisualContextTests.test_visual_conclusion_requires_successful_inspection",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_effects_negation_and_other_room_queries_cannot_use_read_only_cache",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_invalid_or_overflowing_embedding_vectors_fail_closed",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_lexical_cache_scope_expiry_and_audio_memory_bound",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_nested_secret_mask_merge_does_not_replace_credentials_or_mask_token_limits",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_semantic_threshold_and_ambiguity_margin_fail_closed",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_cache.VoiceCacheTests.test_status_cache_invalidates_for_state_policy_user_and_configuration_changes",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_channel.VoiceTests.test_binary_audio_header_uses_big_endian_and_rejects_malformed_lengths",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_channel.VoiceTests.test_pcm_frames_transcription_and_binary_reply_share_auth_scope",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_channel.VoiceTests.test_real_websocket_authentication_and_transcript_reply",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_channel.VoiceTests.test_shutdown_cancels_and_drains_active_transcription_before_database_close",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_help.VoiceHelpTests.test_invalid_and_stale_requests_never_create_workflow",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_help.VoiceHelpTests.test_negative_and_hypothetical_speech_cannot_trigger_alert",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_help.VoiceHelpTests.test_panel_only_publishes_acknowledged_request_not_fabricated_events",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_help.VoiceHelpTests.test_real_workflow_accepts_feedback_and_deduplicates_request",
+    "status": "passed"
+  },
+  {
+    "test": "test_voice_help.VoiceHelpTests.test_timeout_survives_restart",
+    "status": "passed"
+  },
+  {
+    "test": "test_webhooks.WebhookTests.test_signed_delivery_and_reference_integrity",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_failure_replans",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_invalid_action_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_knowledge_controls_actions",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_response_channel_missing_is_not_no_response",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_safe_requires_low_risk",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_unavailable_input_never_archived_as_normal",
+    "status": "passed"
+  },
+  {
+    "test": "test_workflow.WorkflowTests.test_unknown_topic_rejected",
+    "status": "passed"
+  },
+  {
+    "test": "test_workspace_tools.WorkspaceTests.test_command_needs_allowlist_and_explicit_approval_without_inherited_secrets",
+    "status": "passed"
+  },
+  {
+    "test": "test_workspace_tools.WorkspaceTests.test_pending_approval_cannot_follow_a_changed_root_and_command_output_is_bounded",
+    "status": "passed"
+  },
+  {
+    "test": "test_workspace_tools.WorkspaceTests.test_write_approval_denial_idempotency_and_scope",
+    "status": "passed"
+  }
+]

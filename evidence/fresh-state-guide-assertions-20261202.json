@@ -1,0 +1,9 @@
+{
+  "tenConfigDomains": true,
+  "wal": true,
+  "foreignKeys": true,
+  "tableCount": 29,
+  "migrationTable": true,
+  "toolCatalogSize": 29,
+  "schemaFileMatchesRuntime": true
+}

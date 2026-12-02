@@ -1,0 +1,329 @@
+{
+  "id": "s3-adl-08-masked",
+  "subject": 3,
+  "path": "Subject 3/ADL/08.mp4",
+  "targetFall": false,
+  "activityTags": [
+    "normal_activity",
+    "lying_down",
+    "synthetic_occlusion"
+  ],
+  "description": "Sitting to sleeping on the floor",
+  "authorClasses": "Sitting[0 to 0.8]; Sleeping[0.8 to 4]",
+  "fallIntervalsSeconds": [],
+  "labelSource": "gmd-labels/s3-ADL.csv",
+  "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/08.mp4",
+  "gitBlobSha1": "a38dca4aed2a27d930354beeb7d36911a7b8dd55",
+  "synthetic": true,
+  "sha256": "b383bb83a22b286cfc65fdd934137ee8b29e84aef7be0b540271d7c69d10fa8b",
+  "sourceClipId": "s3-adl-08",
+  "maskNormalizedXYXY": [
+    0.35,
+    0.35,
+    0.65,
+    0.85
+  ],
+  "durationSeconds": 4.896166666666667,
+  "videoFps": 29.819246349184738,
+  "effectiveSampleFps": 9.93974878306158,
+  "sampleCount": 49,
+  "unknownSamples": 49,
+  "alarmSeconds": [],
+  "alarmsBeforeAuthorFallStart": [],
+  "samples": [
+    {
+      "mediaSeconds": 0.0,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.1006,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.2012,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.3018,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 0.4024,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.503,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.6036,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.7042,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.8048,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 0.9055,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.0061,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.1067,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.2073,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.3079,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.4085,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.5091,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.6097,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.7103,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 1.8109,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 1.9115,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.0121,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.1127,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.2133,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.3139,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.4145,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.5152,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.6158,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.7164,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.817,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 2.9176,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.0182,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.1188,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.2194,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.32,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.4206,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.5212,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.6218,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.7224,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 3.823,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 3.9236,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.0242,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.1249,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.2255,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.3261,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 4.4267,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.5273,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.6279,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.7285,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 0
+    },
+    {
+      "mediaSeconds": 4.8291,
+      "posture": "unknown",
+      "topic": "observation_fault",
+      "people": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "虚拟照护灯与温度传感器",
+  "description": "课程协议演示；温度和灯状态均为模拟数据，不驱动物理硬件",
+  "commands": {
+    "set_light": {
+      "description": "改变虚拟灯状态",
+      "parameters": {
+        "on": {
+          "type": "bool",
+          "description": "是否开启",
+          "required": true
+        }
+      }
+    },
+    "set_temperature": {
+      "description": "设置演示温度，不是真实测量",
+      "parameters": {
+        "temperature": {
+          "type": "float",
+          "description": "演示温度值",
+          "required": true
+        }
+      }
+    }
+  },
+  "properties": {
+    "temperature": {
+      "type": "float",
+      "description": "演示温度",
+      "defaultValue": 25.0
+    },
+    "on": {
+      "type": "bool",
+      "description": "虚拟灯状态",
+      "defaultValue": false
+    }
+  },
+  "events": {},
+  "jobs": {
+    "signal_test": {
+      "description": "Virtual lamp signal test: turn on then off; requires explicit approval",
+      "steps": [
+        {
+          "id": "set_light",
+          "input": {
+            "on": true
+          }
+        },
+        {
+          "id": "set_light",
+          "input": {
+            "on": false
+          }
+        }
+      ]
+    }
+  }
+}

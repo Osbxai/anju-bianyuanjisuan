@@ -1,0 +1,30 @@
+.venv/
+.python-version
+__pycache__/
+*.py[cod]
+.env
+
+.DS_Store
+
+*.sqlite
+*.sqlite-journal
+
+.venv-vision/
+models/*.pt
+
+*.sqlite-shm
+*.sqlite-wal
+
+models/whisper/
+models/embeddings/
+.config-key
+
+.device_agent/
+
+node_modules/
+
+# Public benchmark media are fetched and hash-verified separately (see examples/benchmark).
+datasets/
+
+# Large release archives exceed GitHub's 100 MB file limit; distributed separately.
+release/*.zip

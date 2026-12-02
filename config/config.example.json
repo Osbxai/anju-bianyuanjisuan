@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "cloud": {
+    "worker": false
+  },
+  "mqtt": {
+    "brokerUrl": "mqtt://127.0.0.1:21885",
+    "keepAliveSeconds": 60,
+    "autoReconnect": true,
+    "reconnectPeriodMs": 1000,
+    "cleanStart": true
+  },
+  "models": {
+    "vision": {
+      "provider": "openai",
+      "baseUrl": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "apiKey": "",
+      "temperature": 0
+    }
+  },
+  "iotPlatform": {
+    "providerId": "default",
+    "config": {}
+  },
+  "voice": {
+    "enabled": false
+  },
+  "im": {},
+  "logging": {
+    "level": "info"
+  },
+  "aiCredits": {
+    "enabled": false
+  },
+  "permissions": {
+    "writeFile": false,
+    "executeCommand": false,
+    "toolEditorMutations": false,
+    "tools": [
+      "inspect_device",
+      "inspect_visual_context",
+      "search_knowledge"
+    ]
+  }
+}

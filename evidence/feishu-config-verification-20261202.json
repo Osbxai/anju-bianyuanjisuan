@@ -1,0 +1,14 @@
+{
+  "appIdConfigured": true,
+  "secretConfigured": true,
+  "bindingCount": 1,
+  "messagesSent": 0,
+  "tenantAuthCode": 0,
+  "historyChecks": [
+    {
+      "code": 0,
+      "items": 14,
+      "appReplies": 4
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "originalAndFinalVisionConfigEqual": true,
+  "decryptionIssues": [],
+  "configuredVisionModel": "deepseek-flash",
+  "baseUrlConfigured": true,
+  "apiKeyConfigured": true,
+  "attempts": [
+    {
+      "status": "failed",
+      "reason": "image random challenge mismatch"
+    },
+    {
+      "status": "failed",
+      "reason": "image random challenge mismatch"
+    },
+    {
+      "status": "passed",
+      "reason": "image characters and colors read correctly; raw images cleared"
+    },
+    {
+      "status": "passed",
+      "reason": "Second fresh image challenge passed with real model"
+    }
+  ],
+  "conclusion": "No missing vision configuration; nondeterministic recognition observed",
+  "oldProjectDeleted": false,
+  "availableApiModels": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "configuredApiModelValid": true,
+  "officialVisionDocumentation": "https://api-docs.deepseek.com/guides/vision/",
+  "diagnosis": "Configured deepseek-flash is a valid vision-capable model. Prior failures were image character recognition assertions, not model startup or missing configuration.",
+  "browserLiveAttempt": {
+    "status": "failed",
+    "failurePoint": "page.wait_for_function answer contains exact image challenge",
+    "classification": "Browser answer assertion timeout; Chrome warnings alone do not establish startup failure"
+  }
+}

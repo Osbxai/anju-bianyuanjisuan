@@ -1,0 +1,26 @@
+{
+  "consoleInteractions": "passed",
+  "deviceSelectionPersistent": true,
+  "themePersistent": true,
+  "secretsRedacted": true,
+  "usageRatesAndQuotaSaved": true,
+  "workspaceApprovalAndDenial": true,
+  "deviceJobApprovalExecuted": true,
+  "promptTaskDraftVerified": true,
+  "sdkRuntimeOptions": 4,
+  "sdkDownloadsVerified": [
+    "bun",
+    "c"
+  ],
+  "workflowSaved": true,
+  "workflowNodeDialogEdited": true,
+  "workflowNodeFieldsEdited": true,
+  "productErrorLineColumnSelected": true,
+  "visualUploadToolAnalysisAndCleanup": true,
+  "visualModelIsExplicitFixture": true,
+  "timerTimezoneDisplayed": true,
+  "syntheticEventsPerSecond": 50,
+  "longestBrowserTaskMs": 0,
+  "pageErrors": [],
+  "disposableState": true
+}

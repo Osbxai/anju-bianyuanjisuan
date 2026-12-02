@@ -1,0 +1,740 @@
+{
+  "sourceSha256": "05f1d2fc7c3a09d8b62f0feb38e2e2817b18b003b981c28a3db30095bd3bede0",
+  "sourceName": "2b0d7d95580a768e6f11d71330a2fb58.mp4",
+  "videoFps": 30.0,
+  "videoFrames": 195,
+  "videoDurationSeconds": 6.5,
+  "sampleStride": 3,
+  "sampleCount": 65,
+  "effectiveSampleFps": 10.0,
+  "postures": {
+    "upright": 39,
+    "horizontal": 15,
+    "unknown": 11
+  },
+  "personCounts": {
+    "2": 44,
+    "1": 10,
+    "3": 9,
+    "4": 2
+  },
+  "inferenceMs": {
+    "median": 35.37,
+    "p95": 37.15,
+    "first": 11259.59
+  },
+  "processingWallSeconds": 37.428,
+  "segments": [
+    {
+      "startSeconds": 0.0,
+      "endSeconds": 1.9,
+      "posture": "upright"
+    },
+    {
+      "startSeconds": 2.0,
+      "endSeconds": 3.4,
+      "posture": "horizontal"
+    },
+    {
+      "startSeconds": 3.5,
+      "endSeconds": 5.3,
+      "posture": "upright"
+    },
+    {
+      "startSeconds": 5.4,
+      "endSeconds": 6.4,
+      "posture": "unknown"
+    }
+  ],
+  "transitions": [
+    {
+      "mediaSeconds": 2.0,
+      "event_id": "39e4cfd098da4a5fbc189687d7bfd9fa",
+      "room": "video-test",
+      "transition": "observation_fault",
+      "inference": {
+        "probability": null,
+        "level": "unknown",
+        "topic": "observation_fault",
+        "features": {
+          "action": {
+            "label": "未检测到举手",
+            "code": "hands_not_raised",
+            "basis": "双肩和双腕可见，未满足举手条件"
+          },
+          "posture": "horizontal",
+          "person_count": 2,
+          "diagnostic": "姿态证据有效（检测到 2 人）",
+          "consecutive_horizontal": 1,
+          "inference_ms": 34.36,
+          "raw_frame_saved": false,
+          "runtime": "local CPU browser input"
+        },
+        "model": "local YOLO pose + experimental temporal posture rules",
+        "reason": "Only posture evidence; not a trained fall classifier or smoke detector"
+      },
+      "input_source": "local pose inference",
+      "observation_id": "video-60"
+    },
+    {
+      "mediaSeconds": 3.2,
+      "event_id": "f992338260cc46a5bb5433511a0c4de3",
+      "room": "video-test",
+      "transition": "opened",
+      "inference": {
+        "probability": null,
+        "level": "medium",
+        "topic": "fall",
+        "features": {
+          "action": {
+            "label": "未检测到举手",
+            "code": "hands_not_raised",
+            "basis": "双肩和双腕可见，未满足举手条件"
+          },
+          "posture": "horizontal",
+          "person_count": 2,
+          "diagnostic": "姿态证据有效（检测到 2 人）",
+          "consecutive_horizontal": 13,
+          "inference_ms": 35.17,
+          "raw_frame_saved": false,
+          "runtime": "local CPU browser input"
+        },
+        "model": "local YOLO pose + experimental temporal posture rules",
+        "reason": "Only posture evidence; not a trained fall classifier or smoke detector"
+      },
+      "input_source": "local pose inference",
+      "observation_id": "video-96"
+    },
+    {
+      "mediaSeconds": 5.4,
+      "event_id": "f992338260cc46a5bb5433511a0c4de3",
+      "room": "video-test",
+      "transition": "observation_fault",
+      "inference": {
+        "probability": null,
+        "level": "unknown",
+        "topic": "observation_fault",
+        "features": {
+          "action": {
+            "label": "手部证据不足",
+            "code": "unknown",
+            "basis": "请让双肩及双手进入画面；不把遮挡当作未举手"
+          },
+          "posture": "unknown",
+          "person_count": 1,
+          "diagnostic": "肩髋关键点不完整或置信度不足，请后退让上身和髋部完整入镜",
+          "consecutive_horizontal": 0,
+          "inference_ms": 34.57,
+          "raw_frame_saved": false,
+          "runtime": "local CPU browser input"
+        },
+        "model": "local YOLO pose + experimental temporal posture rules",
+        "reason": "Only posture evidence; not a trained fall classifier or smoke detector"
+      },
+      "input_source": "local pose inference",
+      "observation_id": "video-162"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "f992338260cc46a5bb5433511a0c4de3",
+      "status": "waiting"
+    }
+  ],
+  "plannedVirtualActions": {
+    "record_incident": 2,
+    "local_fallback": 2,
+    "turn_on_light": 1,
+    "speak": 1
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "mediaSeconds": 0.0,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 11259.59
+    },
+    {
+      "frame": 3,
+      "mediaSeconds": 0.1,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.64
+    },
+    {
+      "frame": 6,
+      "mediaSeconds": 0.2,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 37.38
+    },
+    {
+      "frame": 9,
+      "mediaSeconds": 0.3,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.48
+    },
+    {
+      "frame": 12,
+      "mediaSeconds": 0.4,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.21
+    },
+    {
+      "frame": 15,
+      "mediaSeconds": 0.5,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 33.95
+    },
+    {
+      "frame": 18,
+      "mediaSeconds": 0.6,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 37.13
+    },
+    {
+      "frame": 21,
+      "mediaSeconds": 0.7,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 34.37
+    },
+    {
+      "frame": 24,
+      "mediaSeconds": 0.8,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.4
+    },
+    {
+      "frame": 27,
+      "mediaSeconds": 0.9,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 33.19
+    },
+    {
+      "frame": 30,
+      "mediaSeconds": 1.0,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 34.68
+    },
+    {
+      "frame": 33,
+      "mediaSeconds": 1.1,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.45
+    },
+    {
+      "frame": 36,
+      "mediaSeconds": 1.2,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.62
+    },
+    {
+      "frame": 39,
+      "mediaSeconds": 1.3,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 51.49
+    },
+    {
+      "frame": 42,
+      "mediaSeconds": 1.4,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.67
+    },
+    {
+      "frame": 45,
+      "mediaSeconds": 1.5,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.29
+    },
+    {
+      "frame": 48,
+      "mediaSeconds": 1.6,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 34.43
+    },
+    {
+      "frame": 51,
+      "mediaSeconds": 1.7,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 34.96
+    },
+    {
+      "frame": 54,
+      "mediaSeconds": 1.8,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 33.87
+    },
+    {
+      "frame": 57,
+      "mediaSeconds": 1.9,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.18
+    },
+    {
+      "frame": 60,
+      "mediaSeconds": 2.0,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 1,
+      "topic": "observation_fault",
+      "inferenceMs": 34.36
+    },
+    {
+      "frame": 63,
+      "mediaSeconds": 2.1,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 2,
+      "topic": "observation_fault",
+      "inferenceMs": 32.72
+    },
+    {
+      "frame": 66,
+      "mediaSeconds": 2.2,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 3,
+      "topic": "fall",
+      "inferenceMs": 35.51
+    },
+    {
+      "frame": 69,
+      "mediaSeconds": 2.3,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 4,
+      "topic": "fall",
+      "inferenceMs": 35.47
+    },
+    {
+      "frame": 72,
+      "mediaSeconds": 2.4,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 5,
+      "topic": "fall",
+      "inferenceMs": 36.08
+    },
+    {
+      "frame": 75,
+      "mediaSeconds": 2.5,
+      "posture": "horizontal",
+      "people": 1,
+      "consecutiveHorizontal": 6,
+      "topic": "fall",
+      "inferenceMs": 35.06
+    },
+    {
+      "frame": 78,
+      "mediaSeconds": 2.6,
+      "posture": "horizontal",
+      "people": 1,
+      "consecutiveHorizontal": 7,
+      "topic": "fall",
+      "inferenceMs": 37.13
+    },
+    {
+      "frame": 81,
+      "mediaSeconds": 2.7,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 8,
+      "topic": "fall",
+      "inferenceMs": 35.24
+    },
+    {
+      "frame": 84,
+      "mediaSeconds": 2.8,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 9,
+      "topic": "fall",
+      "inferenceMs": 35.09
+    },
+    {
+      "frame": 87,
+      "mediaSeconds": 2.9,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 10,
+      "topic": "fall",
+      "inferenceMs": 35.74
+    },
+    {
+      "frame": 90,
+      "mediaSeconds": 3.0,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 11,
+      "topic": "fall",
+      "inferenceMs": 35.02
+    },
+    {
+      "frame": 93,
+      "mediaSeconds": 3.1,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 12,
+      "topic": "fall",
+      "inferenceMs": 35.73
+    },
+    {
+      "frame": 96,
+      "mediaSeconds": 3.2,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 13,
+      "topic": "fall",
+      "inferenceMs": 35.17
+    },
+    {
+      "frame": 99,
+      "mediaSeconds": 3.3,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 14,
+      "topic": "fall",
+      "inferenceMs": 34.21
+    },
+    {
+      "frame": 102,
+      "mediaSeconds": 3.4,
+      "posture": "horizontal",
+      "people": 2,
+      "consecutiveHorizontal": 15,
+      "topic": "fall",
+      "inferenceMs": 34.36
+    },
+    {
+      "frame": 105,
+      "mediaSeconds": 3.5,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.49
+    },
+    {
+      "frame": 108,
+      "mediaSeconds": 3.6,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.15
+    },
+    {
+      "frame": 111,
+      "mediaSeconds": 3.7,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.49
+    },
+    {
+      "frame": 114,
+      "mediaSeconds": 3.8,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.02
+    },
+    {
+      "frame": 117,
+      "mediaSeconds": 3.9,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.46
+    },
+    {
+      "frame": 120,
+      "mediaSeconds": 4.0,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 33.53
+    },
+    {
+      "frame": 123,
+      "mediaSeconds": 4.1,
+      "posture": "upright",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.39
+    },
+    {
+      "frame": 126,
+      "mediaSeconds": 4.2,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.9
+    },
+    {
+      "frame": 129,
+      "mediaSeconds": 4.3,
+      "posture": "upright",
+      "people": 4,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.32
+    },
+    {
+      "frame": 132,
+      "mediaSeconds": 4.4,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.26
+    },
+    {
+      "frame": 135,
+      "mediaSeconds": 4.5,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.37
+    },
+    {
+      "frame": 138,
+      "mediaSeconds": 4.6,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.88
+    },
+    {
+      "frame": 141,
+      "mediaSeconds": 4.7,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 36.24
+    },
+    {
+      "frame": 144,
+      "mediaSeconds": 4.8,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.84
+    },
+    {
+      "frame": 147,
+      "mediaSeconds": 4.9,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.36
+    },
+    {
+      "frame": 150,
+      "mediaSeconds": 5.0,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 37.15
+    },
+    {
+      "frame": 153,
+      "mediaSeconds": 5.1,
+      "posture": "upright",
+      "people": 3,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.09
+    },
+    {
+      "frame": 156,
+      "mediaSeconds": 5.2,
+      "posture": "upright",
+      "people": 4,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 34.83
+    },
+    {
+      "frame": 159,
+      "mediaSeconds": 5.3,
+      "posture": "upright",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "normal",
+      "inferenceMs": 35.61
+    },
+    {
+      "frame": 162,
+      "mediaSeconds": 5.4,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 34.57
+    },
+    {
+      "frame": 165,
+      "mediaSeconds": 5.5,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 35.4
+    },
+    {
+      "frame": 168,
+      "mediaSeconds": 5.6,
+      "posture": "unknown",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 35.01
+    },
+    {
+      "frame": 171,
+      "mediaSeconds": 5.7,
+      "posture": "unknown",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 35.75
+    },
+    {
+      "frame": 174,
+      "mediaSeconds": 5.8,
+      "posture": "unknown",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 35.05
+    },
+    {
+      "frame": 177,
+      "mediaSeconds": 5.9,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 34.81
+    },
+    {
+      "frame": 180,
+      "mediaSeconds": 6.0,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 33.51
+    },
+    {
+      "frame": 183,
+      "mediaSeconds": 6.1,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 32.72
+    },
+    {
+      "frame": 186,
+      "mediaSeconds": 6.2,
+      "posture": "unknown",
+      "people": 2,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 37.08
+    },
+    {
+      "frame": 189,
+      "mediaSeconds": 6.3,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 33.89
+    },
+    {
+      "frame": 192,
+      "mediaSeconds": 6.4,
+      "posture": "unknown",
+      "people": 1,
+      "consecutiveHorizontal": 0,
+      "topic": "observation_fault",
+      "inferenceMs": 35.09
+    }
+  ],
+  "rawFramesSaved": false,
+  "accuracyMeasured": false,
+  "scope": "Real CPU YOLO via BrowserVision; JPEG input; media-time state-machine replay. Workflow commands are planned only; no MQTT transport, LLM or physical execution is certified by this diagnostic. No labeled dataset or accuracy claim."
+}

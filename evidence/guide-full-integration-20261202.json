@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-02",
+  "command": "VOICE_PYTHON=.venv/bin/python VISION_PYTHON=.venv/bin/python bash scripts/acceptance.sh --cloud --device-protocol --voice --vision --live --mqtt --course",
+  "exitCode": 0,
+  "pythonTests": 240,
+  "httpRequests": 85,
+  "bunTests": 12,
+  "nodeTests": 10,
+  "staticChecks": "passed",
+  "postgresIntegration": "passed",
+  "structuredResults": [
+    {
+      "sourceHttpRequests": 85,
+      "fakeModel": true,
+      "virtualDevice": true,
+      "operatorStateModified": false,
+      "status": "passed"
+    },
+    {
+      "transport": "real TCP MQTT",
+      "broker": "amqtt test broker, not EMQX",
+      "dashboard_http": false,
+      "feedback_help": true,
+      "processes": 3,
+      "final_state": "normal",
+      "virtual_receipts": 5
+    },
+    {
+      "transport": "real MQTT",
+      "broker": "amqtt, not EMQX",
+      "stale_does_not_trigger": true,
+      "silence_detected": true,
+      "active_incident_preserved_on_recovery": true,
+      "camera_reset_preserves_incident": true,
+      "voice_help_feedback_and_timeout": true
+    },
+    {
+      "input": "synthetic local speech; not microphone",
+      "binaryFraming": "u8 type, u8 reserved, u16 big-endian length",
+      "asr": "real cached Whisper tiny CPU on both turns",
+      "model": "local read-only status route; complex prompts use the configured model",
+      "device": "virtual read-only sensor",
+      "recognizerPreparationMs": 4105,
+      "coldReplyMeans": "first uncached request after speech service preparation",
+      "rounds": [
+        {
+          "cached": false,
+          "eventCounts": {
+            "transcript": 1,
+            "status": 1,
+            "tool_start": 1,
+            "tool_result": 1,
+            "complete": 1,
+            "audio_start": 1,
+            "audio_end": 1
+          },
+          "receivedPcmBytes": 137684,
+          "totalMs": 986,
+          "firstAudioAfterInputMs": 977,
+          "ttsFirstFrameAfterAnswerMs": 595
+        },
+        {
+          "cached": false,
+          "eventCounts": {
+            "transcript": 1,
+            "status": 1,
+            "tool_start": 1,
+            "tool_result": 1,
+            "complete": 1,
+            "audio_start": 1,
+            "audio_end": 1
+          },
+          "receivedPcmBytes": 137684,
+          "totalMs": 689,
+          "firstAudioAfterInputMs": 678,
+          "ttsFirstFrameAfterAnswerMs": 602
+        },
+        {
+          "cached": false,
+          "eventCounts": {
+            "transcript": 1,
+            "status": 1,
+            "tool_start": 1,
+            "tool_result": 1,
+            "complete": 1,
+            "audio_start": 1,
+            "audio_end": 1
+          },
+          "receivedPcmBytes": 137684,
+          "totalMs": 681,
+          "firstAudioAfterInputMs": 671,
+          "ttsFirstFrameAfterAnswerMs": 595
+        },
+        {
+          "cached": true,
+          "eventCounts": {
+            "transcript": 1,
+            "complete": 1,
+            "audio_start": 1,
+            "audio_end": 1
+          },
+          "receivedPcmBytes": 137684,
+          "totalMs": 85,
+          "firstAudioAfterInputMs": 76,
+          "ttsFirstFrameAfterAnswerMs": 0
+        }
+      ],
+      "rawAudioRetained": false
+    },
+    {
+      "liveVisualModel": "passed",
+      "realAgentToolLoop": true,
+      "imageOnlyRandomChallengeMatched": true,
+      "analysis": "图像分析结果如下（仅依据本回合图片，未进行任何设备操作）：\n\n- **图片下方的六位字符：`TTBXYB`**\n- **上方左侧矩形：红色**\n- **上方右侧矩形：蓝色**\n\n以上字符为图片中直接读取的结果，未作任何猜测；本回合仅执行了视觉分析，未操作任何设备。",
+      "frameStoreEmptyAfterTurn": true,
+      "rawImagePersisted": false,
+      "deviceEffects": false,
+      "operatorStateModified": false,
+      "browserLiveModelAndCleanupVerified": false,
+      "toolPolicy": [
+        "inspect_device",
+        "inspect_visual_context"
+      ]
+    },
+    {
+      "transport": "real MQTT TCP",
+      "topicContracts": "guide default v1/device-agent",
+      "telemetryRegistered": true,
+      "commandStatus": "succeeded",
+      "virtualActuator": true,
+      "physicalExecutionVerified": false
+    },
+    {
+      "sdk": "generated standalone python SDK",
+      "telemetry": "real MQTT",
+      "commandStatus": "succeeded",
+      "approvedJobStatus": "completed",
+      "approvedJobSteps": 2,
+      "states": [
+        "queued",
+        "published",
+        "succeeded"
+      ],
+      "virtualDevice": true,
+      "physicalExecutionVerified": false
+    },
+    {
+      "sdk": "generated standalone nodejs SDK",
+      "telemetry": "real MQTT",
+      "commandStatus": "succeeded",
+      "approvedJobStatus": "completed",
+      "approvedJobSteps": 2,
+      "states": [
+        "queued",
+        "published",
+        "succeeded"
+      ],
+      "virtualDevice": true,
+      "physicalExecutionVerified": false
+    },
+    {
+      "sdk": "generated standalone bun SDK",
+      "telemetry": "real MQTT",
+      "commandStatus": "succeeded",
+      "approvedJobStatus": "completed",
+      "approvedJobSteps": 2,
+      "states": [
+        "queued",
+        "published",
+        "succeeded"
+      ],
+      "virtualDevice": true,
+      "physicalExecutionVerified": false
+    },
+    {
+      "sdk": "generated standalone c SDK",
+      "telemetry": "real MQTT",
+      "commandStatus": "succeeded",
+      "approvedJobStatus": "completed",
+      "approvedJobSteps": 2,
+      "states": [
+        "queued",
+        "published",
+        "succeeded"
+      ],
+      "virtualDevice": true,
+      "physicalExecutionVerified": false
+    },
+    {
+      "teacherSourceScenes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "passed",
+      "sourceGatewayProcess": true,
+      "generatedSdk": true,
+      "broker": "real EMQX TCP",
+      "model": "live configured model",
+      "device": "virtual",
+      "physicalExecutionVerified": false,
+      "timerWallSeconds": 62.57,
+      "timerRunStatus": "completed",
+      "packaging": "not invoked",
+      "operatorStateModified": false
+    }
+  ],
+  "guideScope": "Project functional checks; not certification of every literal guide assertion",
+  "knownDifferences": [
+    "Cloud config changes invalidate queued tasks rather than execute full frozen config",
+    "Read-only model tools execute serially",
+    "Independent Windows executable not verified",
+    "No new physical camera or physical actuator certification"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "verifiedAt": "2026-12-02T01:02:40.549885+00:00",
+  "modelRunId": "8209a4e81e2848fcbdab70c6d6d285c1",
+  "usage": [
+    {
+      "provider": "api.deepseek.com",
+      "model": "deepseek-flash",
+      "requests": 2,
+      "inputTokens": 1019,
+      "outputTokens": 152,
+      "estimatedCost": null
+    }
+  ],
+  "receipts": [
+    {
+      "requestId": "127915d97e81476d805f6e481a363541",
+      "states": [
+        {
+          "state": "queued",
+          "at": 1796173359.698824
+        },
+        {
+          "state": "published",
+          "at": 1796173359.6989188
+        },
+        {
+          "state": "succeeded",
+          "at": 1796173359.698988
+        }
+      ],
+      "status": "succeeded",
+      "action": "set_light",
+      "result": {
+        "requestId": "127915d97e81476d805f6e481a363541",
+        "code": 0,
+        "state": {
+          "on": true
+        },
+        "virtual": true
+      }
+    }
+  ],
+  "answer": "已成功打开虚拟照护灯。执行回执表明：\n\n- 指令：set_light，参数 on=true\n- 请求 ID：127915d97e81476d805f6e481a363541\n- 状态流转：queued → published → succeeded，最终 status 为 succeeded，code=0\n- 灯状态：on=true，virtual=true\n\n结论：虚拟照护灯已确认处于开启状态。"
+}

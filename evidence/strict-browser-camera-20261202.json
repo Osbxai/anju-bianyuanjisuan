@@ -1,0 +1,13 @@
+{
+  "browserCameraRendering": "passed",
+  "source": "generated live panels and supplied-video import; explicit inference fixture, not physical camera",
+  "videoWaitsForWarmup": true,
+  "nativeVideoIndependentOfSlowInference": true,
+  "transparentOverlay": true,
+  "aspectRatioPreserved": true,
+  "compatibilityColorsPreserved": true,
+  "stopReleasesTracksAndRequests": true,
+  "deviceSwitchReleasesOldTracks": true,
+  "pageErrors": [],
+  "physicalWindowsCameraVerified": false
+}

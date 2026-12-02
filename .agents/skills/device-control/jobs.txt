@@ -1,0 +1,7 @@
+Device jobs are approved command sequences declared under DeviceSpec.jobs.
+Each job has description and 1..8 steps: {"id":"declared_command","input":{...}}.
+Use use_device_job with jobId and empty input; it creates a pending approval only.
+The operator reviews every step in Settings and explicitly approves or denies.
+Use query_device_job with the returned jobRunId for scoped progress and receipts.
+Never call a pending job completed. A failed or interrupted job does not replay automatically.
+Firmware upgrades and other provider-native jobs are not implemented by this command-sequence adapter.

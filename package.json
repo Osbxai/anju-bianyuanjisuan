@@ -1,0 +1,23 @@
+{
+  "name": "edge-eldercare",
+  "version": "0.5.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun apps/agent-gateway/src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check .",
+    "format": "biome format --write .",
+    "test:python": "bash scripts/acceptance.sh",
+    "lint": "biome check .",
+    "build": "bun build apps/agent-gateway/src/main.ts --target=bun --outfile=dist/device-agent.js"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.5",
+    "@types/bun": "1.3.14",
+    "typescript": "5.6.3"
+  },
+  "engines": {
+    "bun": ">=1.3.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "ultralytics": "8.4.223",
+    "torch": "2.15.0",
+    "opencv-python": "5.1.0.95",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  },
+  "verification": {
+    "pythonUnitTests": 240,
+    "pythonUnitTestCommand": "python -m unittest discover -s tests -q",
+    "scoringRegressionTests": 6,
+    "ruff": "F,E9 passed"
+  },
+  "execution": "Local CPU offline replay. No deployment, teammate handles platform/deployment validation."
+}

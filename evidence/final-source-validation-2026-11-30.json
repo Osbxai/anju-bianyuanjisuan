@@ -1,0 +1,281 @@
+{
+  "date": "2026-11-30",
+  "status": "passed",
+  "fixes": [
+    "Explicit tzdata core dependency for portable timezone support",
+    "Command receipt transition order remains stable when wall-clock timestamps tie or move backwards",
+    "Test cleanup closes SQLite before removing Windows temporary directory"
+  ],
+  "macOS": {
+    "collected": 219,
+    "passed": 219,
+    "http": 85,
+    "bun": 12,
+    "node": 10,
+    "staticChecks": "passed"
+  },
+  "linux": {
+    "collected": 219,
+    "passed": 219,
+    "http": 85,
+    "environment": "isolated Python 3.11 container"
+  },
+  "windows": {
+    "environment": "UTM Windows, fresh temporary CPython 3.11.9 amd64 runtime with Windows dependency wheels",
+    "collected": 219,
+    "passed": 218,
+    "skipped": 1,
+    "skipReason": "Windows prevents unlinking an open SQLite database; separate closed-database readiness test passed",
+    "exitCodes": {
+      "http": 0,
+      "unit": 0,
+      "speech": 0
+    },
+    "http": {
+      "sourceHttpRequests": 85,
+      "fakeModel": true,
+      "virtualDevice": true,
+      "operatorStateModified": false,
+      "status": "passed"
+    },
+    "nativeSpeech": {
+      "windowsNativeSpeech": "passed",
+      "sampleRate": 16000,
+      "channels": 1,
+      "sampleBytes": 2,
+      "pcmBytes": 117920,
+      "audioPlayed": false,
+      "rawAudioRetained": false
+    },
+    "operatorStateTransferred": false
+  },
+  "fullIntegration": {
+    "flags": [
+      "cloud",
+      "device-protocol",
+      "voice",
+      "vision",
+      "live",
+      "mqtt",
+      "course"
+    ],
+    "exitCode": 0,
+    "course": {
+      "teacherSourceScenes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "passed",
+      "sourceGatewayProcess": true,
+      "generatedSdk": true,
+      "broker": "real EMQX TCP",
+      "model": "live configured model",
+      "device": "virtual",
+      "physicalExecutionVerified": false,
+      "timerWallSeconds": 62.31,
+      "timerRunStatus": "completed",
+      "packaging": "not invoked",
+      "operatorStateModified": false
+    }
+  },
+  "release": {
+    "release": "passed",
+    "artifact": "edge-eldercare.pyz",
+    "version": "0.5.1",
+    "sha256Verified": true,
+    "resourceHashesVerified": true,
+    "realMqtt": true,
+    "virtualSdk": true,
+    "workflowReceipt": "succeeded",
+    "crudAuthTimersProbes": true,
+    "physicalExecutionVerified": false
+  },
+  "emqxReconnect": {
+    "broker": "EMQX 5.8.8 dedicated test instance",
+    "offline_message_persisted": true,
+    "sqlite_reopen_preserved": true,
+    "reconnected_and_delivered": true,
+    "reconnectAfterBrokerTcpReadyMs": 4432,
+    "scope": "dedicated broker and disposable test client; not network SLA"
+  },
+  "additionalChecks": {
+    "browserConsole": "passed; unchanged source since recorded browser check",
+    "syntheticBrowserCamera": "passed; unchanged source since recorded browser check",
+    "localYolo": "passed; 8 frames from existing demo; no raw recording",
+    "browserConsoleDetails": {
+      "consoleInteractions": "passed",
+      "deviceSelectionPersistent": true,
+      "themePersistent": true,
+      "secretsRedacted": true,
+      "usageRatesAndQuotaSaved": true,
+      "workspaceApprovalAndDenial": true,
+      "deviceJobApprovalExecuted": true,
+      "promptTaskDraftVerified": true,
+      "sdkRuntimeOptions": 4,
+      "sdkDownloadsVerified": [
+        "bun",
+        "c"
+      ],
+      "workflowSaved": true,
+      "workflowNodeDialogEdited": true,
+      "workflowNodeFieldsEdited": true,
+      "productErrorLineColumnSelected": true,
+      "visualUploadToolAnalysisAndCleanup": true,
+      "visualModelIsExplicitFixture": true,
+      "timerTimezoneDisplayed": true,
+      "syntheticEventsPerSecond": 50,
+      "longestBrowserTaskMs": 0,
+      "pageErrors": [],
+      "disposableState": true
+    },
+    "browserCameraDetails": {
+      "browserCameraRendering": "passed",
+      "source": "generated 20fps red/blue panels; not physical camera",
+      "nativeVideoIndependentOfSlowInference": true,
+      "transparentOverlay": true,
+      "aspectRatioPreserved": true,
+      "compatibilityColorsPreserved": true,
+      "stopReleasesTracksAndRequests": true,
+      "deviceSwitchReleasesOldTracks": true,
+      "pageErrors": [],
+      "physicalWindowsCameraVerified": false
+    }
+  },
+  "limits": [
+    "Physical target Windows camera and microphone require verification on the actual computer",
+    "No new IM message sent during this audit",
+    "Linux native local speech synthesis remains unavailable; Linux core source tests do not certify that optional path",
+    "Teacher sign-off and literal original structure are not certified by this local audit"
+  ],
+  "sourceSha256": {
+    "pyproject.toml": "fc2977da497d52e44816c657ab93e047a777820dda44e8665bff0840532795b0",
+    "uv.lock": "3ecff78041b2191662c2995aa04c4c452c7957d2e47dbf45a44b057ea876bb9d",
+    "device_agent/device_service.py": "4a5d16659d4249430cc340ff3215b76a5e7a664702d220d95e4f50112f456ef0",
+    "device_agent/local_speech.py": "4fec889b7d3d47cb897b915655cfbb93cd5a56c9563379a5a81e5a73f6418f64",
+    "tests/test_automation.py": "75db2af575d97a9e6b88ab05e014be9554a578ecdceaeac899a2f220d59aced8",
+    "tests/test_device_service.py": "36d59610a3e2f8fb3beebe4adcb5f73e180a3adbfaed297580141697e94744e8",
+    "scripts/check_windows_speech.py": "27621a91991bdcbe5f47d34ffe991b5491231ccd06dd3b8d67ca49758e473030"
+  },
+  "previouslyVerified": {
+    "recordDate": "2026-11-24T19:59:07.608506+08:00",
+    "checks": {
+      "imVerification": {
+        "readOnly": true,
+        "newMessagesSent": 0,
+        "tenantAuthentication": "passed",
+        "configuredBindingCount": 1,
+        "checks": [
+          {
+            "historyApiCode": 0,
+            "historyItems": 4,
+            "appReplies": 2,
+            "deviceReplyFound": true
+          }
+        ],
+        "userProvidedScreenshot": "real Feishu app reply for project device state",
+        "userReportedWebMicrophone": "project voice-assistant button recognized speech as text; not OS dictation"
+      },
+      "microphoneVerification": {
+        "status": "user现场实测通过",
+        "evidence": "2026-11-24 user confirmed clicking this project web voice-assistant button, speaking and seeing recognized text",
+        "path": "web SpeechRecognition -> transcript",
+        "notClaimed": "This user report does not independently prove microphone -> PCM -> Whisper -> TTS latency; that path is covered separately by synthetic PCM automated tests"
+      },
+      "editorSaveVerification": {
+        "actualVSCodeSave": true,
+        "results": [
+          {
+            "file": "demo_frontend/probe.js",
+            "saveFormatted": true,
+            "maxLineWidth": 24,
+            "importsOrganized": true
+          },
+          {
+            "file": "probe.py",
+            "saveFormatted": true,
+            "maxLineWidth": 34,
+            "importsOrganized": true
+          }
+        ]
+      },
+      "semanticCacheLive": {
+        "realSemanticCache": "passed",
+        "model": "BAAI/bge-small-zh-v1.5",
+        "modelSha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+        "dimensions": 512,
+        "lexicalSimilarity": 0.6666666666666666,
+        "cosineSimilarity": 0.9752860647812226,
+        "semanticThreshold": 0.9,
+        "requiredMargin": 0.03,
+        "crossScopeRejected": true,
+        "operatorConfigModified": false,
+        "inputTextPersisted": false
+      },
+      "kubeEdgePersistence": {
+        "podRecreated": true,
+        "nodeLocalPersistence": true,
+        "allTableCountsPreserved": true,
+        "previousPod": "edge-care-b66df5d5f-skdmv",
+        "newPod": "edge-care-867866bd77-sc28x",
+        "counts": {
+          "edge": {
+            "events": 1,
+            "outbox": 0,
+            "seen": 81,
+            "receipts": 45,
+            "workflows": 9,
+            "commands": 36,
+            "streams": 1
+          },
+          "actuator": {
+            "events": 0,
+            "outbox": 0,
+            "seen": 0,
+            "receipts": 45
+          }
+        }
+      },
+      "tls": {
+        "certificateVerifiedSequentialHttpsWssHandshakes": 20,
+        "websocketsVersion": "15.0.1",
+        "windowsSequentialCertificateVerifiedConnections": 20,
+        "tls13SessionTicketsEnabled": false,
+        "reason": "disable post-handshake tickets to avoid buffered TLS application data invisible to synchronous WebSocket socket readiness polling",
+        "dependencyReason": "Compatible pinned version for official Feishu SDK 1.8.0; TLS session-ticket fix retained and certificate-verified Windows repeat check performed separately",
+        "windowsRepeatVerification": {
+          "exitCode": 0,
+          "certificateVerifiedConnections": 20,
+          "websocketsVersion": "15.0.1"
+        }
+      },
+      "feishuLifecycle": {
+        "feishuLiveWebSocketConnected": true,
+        "shutdownDrained": true,
+        "newMessagesSent": 0,
+        "boundDevices": 0,
+        "unifiedGatewayStartup": true,
+        "invalidConfigurationDoesNotBlockGateway": true,
+        "deliveryRetryDoesNotRepeatAgent": true,
+        "duplicateSuppression": true,
+        "restartDoesNotReplayDeviceEffects": true,
+        "nativeComponents": {
+          "device_agent.feishu_channel": true,
+          "lark_oapi.ws.client": true,
+          "lark_oapi.api.im.v1": true,
+          "websockets.asyncio.client": true
+        }
+      },
+      "hardwareRequirement": {
+        "mandatory": false,
+        "teacherSource": "开发指南/04-设备接入层.md §4.6 本地模拟器：没有硬件也能验收",
+        "simulatorLiveMqttVerified": true,
+        "correction": "Physical lamp/NPU are deployment extensions, not required course acceptance blockers"
+      }
+    }
+  }
+}

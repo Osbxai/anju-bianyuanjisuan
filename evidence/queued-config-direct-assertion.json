@@ -1,0 +1,11 @@
+{
+  "test": "queued_configuration_snapshot",
+  "deviceSpecStored": true,
+  "runtimeConfigurationStored": false,
+  "observedAfterEdit": {
+    "type": "complete",
+    "model": "after",
+    "tools": []
+  },
+  "requirementPassed": false
+}

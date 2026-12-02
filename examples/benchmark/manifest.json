@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": 1,
+  "dataset": "GMDCSA24",
+  "commit": "5abac7693229900cf80f722e878fbb119211fc1c",
+  "license": "CC-BY-4.0 (dataset Zenodo record)",
+  "citation": "Ekram Alam et al. GMDCSA24 (2024). https://doi.org/10.5281/zenodo.12921216",
+  "selection": "Per subject: first 2 lying ADL, first 2 picking/bending ADL, first 2 other ADL; 6 evenly spaced fall files. Metadata-only selection frozen before inference. Initial subset, not a random representative population sample.",
+  "tagProvenance": "Author folder supplies binary fall truth; activity tags derived from author descriptions, not independently time-annotated. partial_visibility means framing/visibility limits, not necessarily physical occlusion. Synthetic mask is NOT an independently recorded event.",
+  "clips": [
+    {
+      "id": "s1-adl-01",
+      "subject": 1,
+      "path": "Subject 1/ADL/01.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Sitting on the bed to sleeping right side on the bed. Face towards camera",
+      "authorClasses": "Sitting[0 to 1]; Sleeping[2 to 8]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/01.mp4",
+      "gitBlobSha1": "04e48b5b6e6b59f3bd1eb35abfd3025d6f689c83",
+      "synthetic": false,
+      "sha256": "781f8a2ec152ba27c2d405b15af5f4a28f453c6e839b61ed3f4f5e2aa9a19aa4"
+    },
+    {
+      "id": "s1-adl-02",
+      "subject": 1,
+      "path": "Subject 1/ADL/02.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Sitting on the bed to sleeping left side on the bed. Face towards the camera",
+      "authorClasses": "Sitting[0 to 0.5]; Sleeping[1.5 to 6]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/02.mp4",
+      "gitBlobSha1": "eb7b1428cf66f009bc1aec5b279f3b650a8960a5",
+      "synthetic": false,
+      "sha256": "8fe5e2a87c3d72b6f178788909d11a0cebe3f9db17c27ea3b44aa24841038791"
+    },
+    {
+      "id": "s1-adl-15",
+      "subject": 1,
+      "path": "Subject 1/ADL/15.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Walking to picking a mobile phone from the ground and then sitting on the chair",
+      "authorClasses": "Sitting[4 to 7]; Walking[0 to 1.5]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/15.mp4",
+      "gitBlobSha1": "903da9245132cf70c10124edd0625c958f702cb8",
+      "synthetic": false,
+      "sha256": "2cf0d421cfd8e34280bf02afc67a4f1d1abee3cd87a23f11e69ef393fedc6fdb"
+    },
+    {
+      "id": "s1-adl-16",
+      "subject": 1,
+      "path": "Subject 1/ADL/16.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Picking the mobile phone from the ground while sitting on the chair",
+      "authorClasses": "Sitting[0 to 3]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/16.mp4",
+      "gitBlobSha1": "0991a3657ee6458f470a9bc419d901f192b43d7a",
+      "synthetic": false,
+      "sha256": "e4e8574c3f9da325757a17f123807ff2ffe31abca4bbbb146a67e5d5f82dad77"
+    },
+    {
+      "id": "s1-adl-05",
+      "subject": 1,
+      "path": "Subject 1/ADL/05.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Coming to the bed and reading book in the sitting position. Front view of the subject. One leg folded",
+      "authorClasses": "Reading[6 to 10]; Sitting[3 to 10]; Walking[1 to 3]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/05.mp4",
+      "gitBlobSha1": "12568281cd6b0a94b09e82c257d44e0c35d12fc5",
+      "synthetic": false,
+      "sha256": "2b963e9a1be9d1b1c9ae9807f07d8c65b6760f24b0006c7d5538c0e5574e242a"
+    },
+    {
+      "id": "s1-adl-06",
+      "subject": 1,
+      "path": "Subject 1/ADL/06.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Sitting on the bed (front view) to reading the book while supporting towards the wall. Side view",
+      "authorClasses": "Reading[3 to 12]; Sitting[0 to 2]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/06.mp4",
+      "gitBlobSha1": "0d651e7f888b18644b3a387d5a3eff5efe1f84b6",
+      "synthetic": false,
+      "sha256": "71fb19f5127a0b073e5e1856a092721b04fbc1d651d1f92f1c2c040d7e30581c"
+    },
+    {
+      "id": "s1-fall-01",
+      "subject": 1,
+      "path": "Subject 1/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "partial_visibility"
+      ],
+      "description": "Falling from sitting on the chair to the ground. Left side Fall. Full body not visible",
+      "authorClasses": "Falling (SW)[3.4 to 6]; Sitting[0 to 3.4]",
+      "fallIntervalsSeconds": [
+        [
+          3.4,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/01.mp4",
+      "gitBlobSha1": "464da3ca519be06f93ed71898082013a4a7e4fae",
+      "synthetic": false,
+      "sha256": "9807eb2335544fc18df2438aa4b5a9df6cd01b3d92bc813339dd4fa29306ee6b"
+    },
+    {
+      "id": "s1-fall-04",
+      "subject": 1,
+      "path": "Subject 1/Fall/04.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Falling from sitting on the chair to the ground. Right side fall",
+      "authorClasses": "Falling (SW)[2.3 to 4]; Sitting[0 to 2.2]",
+      "fallIntervalsSeconds": [
+        [
+          2.3,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/04.mp4",
+      "gitBlobSha1": "0d45e061d21b8d84095ba71b2a39a5c76e2686da",
+      "synthetic": false,
+      "sha256": "a5563045241b462989867ea7973cf08cf5a4684ed43d47e104de1f4964794d5d"
+    },
+    {
+      "id": "s1-fall-07",
+      "subject": 1,
+      "path": "Subject 1/Fall/07.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Walking to falling. Right side fall",
+      "authorClasses": "Falling (SW)[1.1 to 5]; Walking[0 to 1]",
+      "fallIntervalsSeconds": [
+        [
+          1.1,
+          5.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/07.mp4",
+      "gitBlobSha1": "8d271424161fc31f351ac32dd0ec818e57b13f5a",
+      "synthetic": false,
+      "sha256": "e584c98e13100befb24fa1854987d8adb50324e0f73dd6278661a8887b428b86"
+    },
+    {
+      "id": "s1-fall-10",
+      "subject": 1,
+      "path": "Subject 1/Fall/10.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "partial_visibility"
+      ],
+      "description": "Standing position to falling. Forward Fall. Full body (right eye) not visible",
+      "authorClasses": "Falling (FW)[0.7 to 4]; Standing[0 to 0.7]",
+      "fallIntervalsSeconds": [
+        [
+          0.7,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/10.mp4",
+      "gitBlobSha1": "26d5ccd739fb9c3b0e5dfd409b1a8d2a44f4395b",
+      "synthetic": false,
+      "sha256": "93a5b6e7410bf6638890e3b48c5721955b12db56a31eb225ea0a8ae6f00e5f1b"
+    },
+    {
+      "id": "s1-fall-13",
+      "subject": 1,
+      "path": "Subject 1/Fall/13.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "partial_visibility"
+      ],
+      "description": "Standing position to falling. Backward fall. Full body (head) is not visible",
+      "authorClasses": "Falling (BW)[0.4 to 4]; Standing[0 to 0.3]",
+      "fallIntervalsSeconds": [
+        [
+          0.4,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/13.mp4",
+      "gitBlobSha1": "52f59248963ae683777126ff4bc116a0e33487bc",
+      "synthetic": false,
+      "sha256": "955a1e53161fc84b53604815fed71ea872cc18fba0473e4e184c85bf3fe59a67"
+    },
+    {
+      "id": "s1-fall-16",
+      "subject": 1,
+      "path": "Subject 1/Fall/16.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Sitting on the chair (side view) to the left side fall",
+      "authorClasses": "Falling (SW) [ 2.8 to 6]; Sitting [0 to 2.9]",
+      "fallIntervalsSeconds": [
+        [
+          2.8,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/16.mp4",
+      "gitBlobSha1": "dbe036c3b4055e1ce2d625332b7de9367b5688c3",
+      "synthetic": false,
+      "sha256": "ba99029162ed00d1eeb4021320e70b116141a37f1f1150d13304a9d3d78d09a0"
+    },
+    {
+      "id": "s2-adl-03",
+      "subject": 2,
+      "path": "Subject 2/ADL/03.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Walking; removing dust from the bed using a pillow; and sleeping on the bed",
+      "authorClasses": "Sitting[5.6 to 7.4]; Sleeping[8 to 11]; Walking[0 to 4.6]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/03.mp4",
+      "gitBlobSha1": "47de4d6a2b02b984dbcafab95ca9be3e9850d832",
+      "synthetic": false,
+      "sha256": "df03bbbb1cb6c2fb7a91c61671e1722f1514a584bd226f7fa38b7f26767cd930"
+    },
+    {
+      "id": "s2-adl-12",
+      "subject": 2,
+      "path": "Subject 2/ADL/12.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Going to bed and sleeping (belly facing downwards)",
+      "authorClasses": "Sleeping[3 to 7]; Standing[0 to 0.1]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/12.mp4",
+      "gitBlobSha1": "aa83cc15559687e49c40afad920949be7befa61d",
+      "synthetic": false,
+      "sha256": "24559694cceadbcf1bb34f217967c233e412b97e25f9dd9be3f733f4e16067df"
+    },
+    {
+      "id": "s2-adl-02",
+      "subject": 2,
+      "path": "Subject 2/ADL/02.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Picking up a water bottle from the ground and drinking while sitting on the bed",
+      "authorClasses": "Drinking[10.5 to 11]; Sitting [0 to 11];",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/02.mp4",
+      "gitBlobSha1": "fe7fc30f9ee1bb33f4066073adcb6d1438fab9fe",
+      "synthetic": false,
+      "sha256": "3f989365e56fe66b8664b12d2134e50c9f604d49f822a2c70b71fbe09edc2056"
+    },
+    {
+      "id": "s2-adl-04",
+      "subject": 2,
+      "path": "Subject 2/ADL/04.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Yoga: Standing forward bend (Uttanasana)",
+      "authorClasses": "Exercising[0 to 7]; Standing[0 to 7]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/04.mp4",
+      "gitBlobSha1": "3a66525d449c6ff513fd1c20e64108c57039ce3d",
+      "synthetic": false,
+      "sha256": "af4e5edb1e1d7240522e92863240b9b84a076afd071bab622c37ff86685be52a"
+    },
+    {
+      "id": "s2-adl-01",
+      "subject": 2,
+      "path": "Subject 2/ADL/01.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Talking on the mobile phone while sitting on the bed and walking",
+      "authorClasses": "Sitting [0 to 7]; Standing [7.3 to 8.1]; Walking[8.1 to 11]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/01.mp4",
+      "gitBlobSha1": "fe7fe67df069d313d0ea18129c2685b4d212c65b",
+      "synthetic": false,
+      "sha256": "700b8e5e81952f83d62ec0016555d2f8a3d38a9d62ebd1e6c907e12b14aa8d20"
+    },
+    {
+      "id": "s2-adl-05",
+      "subject": 2,
+      "path": "Subject 2/ADL/05.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Throwing a book on the bed; standing up from the ground; walking; and opening the curtain",
+      "authorClasses": "Sitting[0 to 2.8]; Standing[3.1 to 4.1]; Walking[4.1 to 10]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/05.mp4",
+      "gitBlobSha1": "33ef1ef9ec869720bcfc5b2d3a7c869811dbc988",
+      "synthetic": false,
+      "sha256": "b0dc3773042a1ae0f9c131e25a9463be25e566be58813d06c425294e605f0be8"
+    },
+    {
+      "id": "s2-fall-01",
+      "subject": 2,
+      "path": "Subject 2/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Right side fall on the ground",
+      "authorClasses": "Falling (SW)[1.4 to 6]; Standing[0.4 to 1.2]",
+      "fallIntervalsSeconds": [
+        [
+          1.4,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/01.mp4",
+      "gitBlobSha1": "6f308a3873d5768ea81b932d45a521e520368592",
+      "synthetic": false,
+      "sha256": "0448c122dbfdffc423cc6e282cb54f60d801fc1c741de9aafca3f051db7c1abb"
+    },
+    {
+      "id": "s2-fall-06",
+      "subject": 2,
+      "path": "Subject 2/Fall/06.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Walking while seeing the mobile phone then fall backward (left hand not fully in the frame)",
+      "authorClasses": "Falling (BW)[2.1 to 6]; Walking[0 to 1.9]",
+      "fallIntervalsSeconds": [
+        [
+          2.1,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/06.mp4",
+      "gitBlobSha1": "97383ac778d02479de3cc24db9b69ff0c6849584",
+      "synthetic": false,
+      "sha256": "96d7b3948ba6ab7cf5cff2ee6623d277e8c7ed24cc4fa37b591cbc00aba264d5"
+    },
+    {
+      "id": "s2-fall-11",
+      "subject": 2,
+      "path": "Subject 2/Fall/11.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Falling from bed to ground",
+      "authorClasses": "Falling (BW[5.9 to 10]; Walking[0 to 1.3]",
+      "fallIntervalsSeconds": [
+        [
+          5.9,
+          10.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/11.mp4",
+      "gitBlobSha1": "5b70fef36f608290087a1f962b71c42c0078c5c6",
+      "synthetic": false,
+      "sha256": "ed166a2dd711c893c14ebd0c6b38213684317783df9b2dc42489bb1c5dc266ca"
+    },
+    {
+      "id": "s2-fall-15",
+      "subject": 2,
+      "path": "Subject 2/Fall/15.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Writing while sitting on the bed; then falling on the ground",
+      "authorClasses": "Falling (SW)[7.7 to 11]; Sitting[0 to 7.7]; Writing[0 to 4.6]",
+      "fallIntervalsSeconds": [
+        [
+          7.7,
+          11.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/15.mp4",
+      "gitBlobSha1": "16dc597dc09cbfa521ae2ae49bbb9c97a8199eb1",
+      "synthetic": false,
+      "sha256": "4f288257071fb98f363a771c40a24a0088100c4b9b15b770d95b4a0ef599fa63"
+    },
+    {
+      "id": "s2-fall-20",
+      "subject": 2,
+      "path": "Subject 2/Fall/20.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Eating in standing position then falling forward",
+      "authorClasses": "Falling (FW)[7.9 to 11]; Eating[1.6 to 3.2]; Standing[0 to 7.7]",
+      "fallIntervalsSeconds": [
+        [
+          7.9,
+          11.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/20.mp4",
+      "gitBlobSha1": "3d2bfea86181a45ad183b9db9374d95b5ef475cb",
+      "synthetic": false,
+      "sha256": "2c50d5e3b8dc82baf8246bab4b86273fb93375ceea287f1d334a7bc56342fa36"
+    },
+    {
+      "id": "s2-fall-25",
+      "subject": 2,
+      "path": "Subject 2/Fall/25.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Standing then falling backward on the ground",
+      "authorClasses": "Falling (BW)[3 to 7]; Standing[0 to 3]",
+      "fallIntervalsSeconds": [
+        [
+          3.0,
+          7.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/25.mp4",
+      "gitBlobSha1": "c8302f6c8b57a41e86d881c2d213d8244e51372c",
+      "synthetic": false,
+      "sha256": "fafe0e19c418fd99bc56df0e590547dbb11059be2532fe698021b70d4870bb29"
+    },
+    {
+      "id": "s3-adl-03",
+      "subject": 3,
+      "path": "Subject 3/ADL/03.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Getting up from the sleeping position from the bed; Putting a mask on the face; then walking",
+      "authorClasses": "Sitting[3 to 7.4]; Sleeping[0 to 1]; Standing[7.6 to 8.4]; Walking[8.5 to 9]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/03.mp4",
+      "gitBlobSha1": "2837ecbb2ea84ccbbb78edcffe81778c8fa7bbe9",
+      "synthetic": false,
+      "sha256": "f587753621be201cf3a4f00521d99e7869471de47df3d73ec2270efb4bdd0d76"
+    },
+    {
+      "id": "s3-adl-08",
+      "subject": 3,
+      "path": "Subject 3/ADL/08.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Sitting to sleeping on the floor",
+      "authorClasses": "Sitting[0 to 0.8]; Sleeping[0.8 to 4]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/08.mp4",
+      "gitBlobSha1": "a38dca4aed2a27d930354beeb7d36911a7b8dd55",
+      "synthetic": false,
+      "sha256": "b383bb83a22b286cfc65fdd934137ee8b29e84aef7be0b540271d7c69d10fa8b"
+    },
+    {
+      "id": "s3-adl-04",
+      "subject": 3,
+      "path": "Subject 3/ADL/04.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Picking a book from the floor and putting it on the bed; sitting on the bed",
+      "authorClasses": "Sitting[9.2 to 10]; Standing[2.4 to 3.6; 6.6 to 7.9; Walking[3.6 to 5.2; 7.9 to 9.2]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/04.mp4",
+      "gitBlobSha1": "67d22efbe35351a1e5659fb912aba445937e714e",
+      "synthetic": false,
+      "sha256": "6fa12e415b47769e2a27e99a0efcb57393bb01cc88c58da3ad752aeda0a09ed3"
+    },
+    {
+      "id": "s3-adl-05",
+      "subject": 3,
+      "path": "Subject 3/ADL/05.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Exercising (hand down & up with body bending)",
+      "authorClasses": "Exercising[0 to 5]; Standing[0 to 5]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/05.mp4",
+      "gitBlobSha1": "9f2017fd9ae2ba00807ece9335f683d18f8a9067",
+      "synthetic": false,
+      "sha256": "8353ad735c66f1806a77dce2e235e481414023b2dd37a60c6f395f99fca5ac0b"
+    },
+    {
+      "id": "s3-adl-01",
+      "subject": 3,
+      "path": "Subject 3/ADL/01.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Writing something in the notebook while sitting on the bed",
+      "authorClasses": "Sitting[0 to 8]; Writing[0 to 8]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/01.mp4",
+      "gitBlobSha1": "54ae0c8c24fe1331684adede4aa78e78d9be1992",
+      "synthetic": false,
+      "sha256": "17c8df7c792a8b48707003971c9b2a44dd2a75a227b8060570600a263baf7c85"
+    },
+    {
+      "id": "s3-adl-02",
+      "subject": 3,
+      "path": "Subject 3/ADL/02.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Exercise (Hand up & down)",
+      "authorClasses": "Exercising[0 to 9]; Standing[0 to 9]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/02.mp4",
+      "gitBlobSha1": "a15dfabd23790c9c02cb5b476cc3b10b40281c9f",
+      "synthetic": false,
+      "sha256": "ccfd632e5b6422672be2f068f13394b9b120eb861cec9d06ba8b85d84e26e10d"
+    },
+    {
+      "id": "s3-fall-01",
+      "subject": 3,
+      "path": "Subject 3/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "falling forward",
+      "authorClasses": "Fall (FW)[0 to 3]",
+      "fallIntervalsSeconds": [
+        [
+          0.0,
+          3.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/01.mp4",
+      "gitBlobSha1": "63849f8c776ba8197a5df16f9e900bd97e9214be",
+      "synthetic": false,
+      "sha256": "89ed574427ac26e03bc951a43fd98bd9e57cf85d55335fa359b0632050365864"
+    },
+    {
+      "id": "s3-fall-05",
+      "subject": 3,
+      "path": "Subject 3/Fall/05.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Falling slowly from standing position to the floor",
+      "authorClasses": "Falling (BW)[3.2 to 10]; Standing[0 to 3]",
+      "fallIntervalsSeconds": [
+        [
+          3.2,
+          10.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/05.mp4",
+      "gitBlobSha1": "1663613e3e0f00c3d3e3cf705ef5745223cdf313",
+      "synthetic": false,
+      "sha256": "efbb2c6c4721df503426918056b5ed3f233f77b55595b70dce9f9d68c48e650f"
+    },
+    {
+      "id": "s3-fall-09",
+      "subject": 3,
+      "path": "Subject 3/Fall/09.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Reading the book while sitting on the ground; then falling backward",
+      "authorClasses": "Falling (BW)[3.3 to 6]; Reading[0 to 3.3]; Sitting[0 to 3.4]",
+      "fallIntervalsSeconds": [
+        [
+          3.3,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/09.mp4",
+      "gitBlobSha1": "102824d32ae3fa2296e94ddac23ea836607dc767",
+      "synthetic": false,
+      "sha256": "a3149bb1c897d47f7354e33db312ff6ca8e51bfbd702191c03a7b08ac82143e8"
+    },
+    {
+      "id": "s3-fall-13",
+      "subject": 3,
+      "path": "Subject 3/Fall/13.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Writing something in a notebook while sitting position on the floor; then falling backward",
+      "authorClasses": "Falling (BW)[1.4 to 4]; Sitting[0 to 1.4]; Writing[0 to 1.3]",
+      "fallIntervalsSeconds": [
+        [
+          1.4,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/13.mp4",
+      "gitBlobSha1": "d25639c966de928befc72ebfe7c02d8fea071b4b",
+      "synthetic": false,
+      "sha256": "295489f450694ee828a8be2a4d441b4c1c44961c9548205edf67fa992701871b"
+    },
+    {
+      "id": "s3-fall-17",
+      "subject": 3,
+      "path": "Subject 3/Fall/17.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Reading newspaper then falling Backward on the bed",
+      "authorClasses": "Falling (BW)[1.4 to 8]; Reading[0 to 1.1]; Sitting[0 to 1.4]",
+      "fallIntervalsSeconds": [
+        [
+          1.4,
+          8.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/17.mp4",
+      "gitBlobSha1": "c0e414259b54cf9b0c6adea995df9c39ade13927",
+      "synthetic": false,
+      "sha256": "de6400042b58e6bd23e5c18bc1d276b91230a806d573368b8f718649d27d4acf"
+    },
+    {
+      "id": "s3-fall-21",
+      "subject": 3,
+      "path": "Subject 3/Fall/21.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Drinking in standing position then falling sideways",
+      "authorClasses": "Falling (SW)[5.4 to 9]; Drinking[0 to 1.4]; Standing[0 to 4.4]",
+      "fallIntervalsSeconds": [
+        [
+          5.4,
+          9.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/21.mp4",
+      "gitBlobSha1": "5aada1cbc7c28faa5fedf243436d35e2f181f22d",
+      "synthetic": false,
+      "sha256": "3db7463e737831e8e97971e903664c787044341c8531c3519e30388473bd7abe"
+    },
+    {
+      "id": "s4-adl-08",
+      "subject": 4,
+      "path": "Subject 4/ADL/08.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Sleeping to sitting; putting on the goggles and drinking water",
+      "authorClasses": "Drinking[8.5 to 12]; Sitting[2.1 to 12]; Sleeping[0 to 1.1]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/08.mp4",
+      "gitBlobSha1": "e8b9a27b55f83f2e23e43169c1e852975a119de2",
+      "synthetic": false,
+      "sha256": "b56a914572559ea75b58eea722fa483d52092b2ad35e3000708f27b04adb1b8f"
+    },
+    {
+      "id": "s4-adl-10",
+      "subject": 4,
+      "path": "Subject 4/ADL/10.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down"
+      ],
+      "description": "Walking then sleeping on the bed after removing the goggles",
+      "authorClasses": "Sleeping[4.3 to 12]; Walking[0 to 1.4]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/10.mp4",
+      "gitBlobSha1": "dd792111af6642e96d831be0adcaea21dfaf8492",
+      "synthetic": false,
+      "sha256": "9547a6408eeeca6da339b111cf6d3112129ef02105941d7f1c1051c12bb9f849"
+    },
+    {
+      "id": "s4-adl-14",
+      "subject": 4,
+      "path": "Subject 4/ADL/14.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Sitting in the chair to standing on the floor; then picking up the water bottle and drinking water from it",
+      "authorClasses": "Drinking[4.5 to 6.7]; Standing[0 to 0.3; 1.5 to 8]; Walking[0.4 to 1.4]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/14.mp4",
+      "gitBlobSha1": "46cb781aa5ff1d5f7c9329d925f077af9c81ff10",
+      "synthetic": false,
+      "sha256": "e337e1248f012e5db82c5e92879add0fc5bb747b65ae31762b38cca6909f90d4"
+    },
+    {
+      "id": "s4-adl-17",
+      "subject": 4,
+      "path": "Subject 4/ADL/17.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "picking_or_bending"
+      ],
+      "description": "Picking up the book from the floor and putting it on the bed",
+      "authorClasses": "Walking[0 to 6]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/17.mp4",
+      "gitBlobSha1": "dc51aec68e802b763f99f9784246aa449c3ec9e5",
+      "synthetic": false,
+      "sha256": "084c8010f5af4992b7ddf4482fd031d053fc68bbd33ffaa49effd610f5a4426c"
+    },
+    {
+      "id": "s4-adl-01",
+      "subject": 4,
+      "path": "Subject 4/ADL/01.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Wiping the face with a handkerchief while sitting on the bed; cleaning the goggles and putting them on",
+      "authorClasses": "Sitting[0 to 12]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/01.mp4",
+      "gitBlobSha1": "7dbf0869841e3fed0814f8851ebacdca1268996d",
+      "synthetic": false,
+      "sha256": "820bbbb1189ee2fe176b453e3dc26b730cd9a22fe6b0a18b42410732513b8e43"
+    },
+    {
+      "id": "s4-adl-02",
+      "subject": 4,
+      "path": "Subject 4/ADL/02.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity"
+      ],
+      "description": "Talking on the mobile phone while walking",
+      "authorClasses": "Walking[0 to 10]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/02.mp4",
+      "gitBlobSha1": "0191212b9bab2146890cd74056e02356c9c84160",
+      "synthetic": false,
+      "sha256": "a68ce68aa309267d6395cdcd716e13a797994fa838361e03bd337133d9952c7f"
+    },
+    {
+      "id": "s4-fall-01",
+      "subject": 4,
+      "path": "Subject 4/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Standing on the bed to falling (LS) on the bed",
+      "authorClasses": "Falling (SW)[1.8 to 4]; Standing[0 to 1.5]",
+      "fallIntervalsSeconds": [
+        [
+          1.8,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/01.mp4",
+      "gitBlobSha1": "8765c6ffe2c26e5cabcaf828e0a3d58e972a7fb3",
+      "synthetic": false,
+      "sha256": "be235fef9bda633f5f63ccbc28c1dbb6c0138728c5b1696d86f7a6e0c66f4516"
+    },
+    {
+      "id": "s4-fall-04",
+      "subject": 4,
+      "path": "Subject 4/Fall/04.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Walking then falling (forward) view 2",
+      "authorClasses": "Falling (FW)[1.2 to 4]",
+      "fallIntervalsSeconds": [
+        [
+          1.2,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/04.mp4",
+      "gitBlobSha1": "2a220e381a4f59c315623c0c4ff3b28974c52757",
+      "synthetic": false,
+      "sha256": "76d5150ef358dd6c6b6eabe6df75dd866d56049fb5e1a3b471f1bfb5c2e292c2"
+    },
+    {
+      "id": "s4-fall-07",
+      "subject": 4,
+      "path": "Subject 4/Fall/07.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Walking then falling (LS) on the floor",
+      "authorClasses": "Falling (SW)[2.4 to 6]; Walking[0 to 1.6]",
+      "fallIntervalsSeconds": [
+        [
+          2.4,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/07.mp4",
+      "gitBlobSha1": "55d8df5df21e95734daa7931ff492f0d343aff46",
+      "synthetic": false,
+      "sha256": "7931179693dd93e45cf0510d6e1d8caa3313fbdf2c46a53bcf7646992b11a4ec"
+    },
+    {
+      "id": "s4-fall-11",
+      "subject": 4,
+      "path": "Subject 4/Fall/11.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Walking then falling (FW: only waist to toe is visible after falling)",
+      "authorClasses": "Falling (FW)[1.2 to 4]; Walking[0 to 1]",
+      "fallIntervalsSeconds": [
+        [
+          1.2,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/11.mp4",
+      "gitBlobSha1": "2f7ce1d43b5d4367592fa9398a05685843d06511",
+      "synthetic": false,
+      "sha256": "3a5ac3e006b4b184f1c76fec5a8fe1e3db57c2de046c357546b3a76f0d167b15"
+    },
+    {
+      "id": "s4-fall-14",
+      "subject": 4,
+      "path": "Subject 4/Fall/14.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Falling (RS) on the bed from sitting on the bed then falling (LS) to the floor",
+      "authorClasses": "Falling (SW)[0.8 to 5]; Sitting[0 to 0.8]",
+      "fallIntervalsSeconds": [
+        [
+          0.8,
+          5.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/14.mp4",
+      "gitBlobSha1": "4cbd2676db1360b0224ebf2e5d34d1170aa688d7",
+      "synthetic": false,
+      "sha256": "20c40c92d64000eec9e92a07dd1c2495fd11d5d1bf362228a7cb2f6d1d2b0db5"
+    },
+    {
+      "id": "s4-fall-17",
+      "subject": 4,
+      "path": "Subject 4/Fall/17.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall"
+      ],
+      "description": "Falling (LS) on the bed from sitting on the bed",
+      "authorClasses": "Falling (SW)[2.8 to 6]; Sitting[0 to 2.6]",
+      "fallIntervalsSeconds": [
+        [
+          2.8,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/17.mp4",
+      "gitBlobSha1": "2f22163dbab1ad52917ce81acee90b7638fb8496",
+      "synthetic": false,
+      "sha256": "ee5a78873971ccedf0445625e1b4f13c6b3dcc12598063842b9f97d23fb9acc2"
+    },
+    {
+      "id": "s1-adl-01-masked",
+      "subject": 1,
+      "path": "Subject 1/ADL/01.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Sitting on the bed to sleeping right side on the bed. Face towards camera",
+      "authorClasses": "Sitting[0 to 1]; Sleeping[2 to 8]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/01.mp4",
+      "gitBlobSha1": "04e48b5b6e6b59f3bd1eb35abfd3025d6f689c83",
+      "synthetic": true,
+      "sha256": "781f8a2ec152ba27c2d405b15af5f4a28f453c6e839b61ed3f4f5e2aa9a19aa4",
+      "sourceClipId": "s1-adl-01",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s1-adl-02-masked",
+      "subject": 1,
+      "path": "Subject 1/ADL/02.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Sitting on the bed to sleeping left side on the bed. Face towards the camera",
+      "authorClasses": "Sitting[0 to 0.5]; Sleeping[1.5 to 6]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s1-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/ADL/02.mp4",
+      "gitBlobSha1": "eb7b1428cf66f009bc1aec5b279f3b650a8960a5",
+      "synthetic": true,
+      "sha256": "8fe5e2a87c3d72b6f178788909d11a0cebe3f9db17c27ea3b44aa24841038791",
+      "sourceClipId": "s1-adl-02",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s1-fall-01-masked",
+      "subject": 1,
+      "path": "Subject 1/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "partial_visibility",
+        "synthetic_occlusion"
+      ],
+      "description": "Falling from sitting on the chair to the ground. Left side Fall. Full body not visible",
+      "authorClasses": "Falling (SW)[3.4 to 6]; Sitting[0 to 3.4]",
+      "fallIntervalsSeconds": [
+        [
+          3.4,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/01.mp4",
+      "gitBlobSha1": "464da3ca519be06f93ed71898082013a4a7e4fae",
+      "synthetic": true,
+      "sha256": "9807eb2335544fc18df2438aa4b5a9df6cd01b3d92bc813339dd4fa29306ee6b",
+      "sourceClipId": "s1-fall-01",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s1-fall-04-masked",
+      "subject": 1,
+      "path": "Subject 1/Fall/04.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Falling from sitting on the chair to the ground. Right side fall",
+      "authorClasses": "Falling (SW)[2.3 to 4]; Sitting[0 to 2.2]",
+      "fallIntervalsSeconds": [
+        [
+          2.3,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s1-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%201/Fall/04.mp4",
+      "gitBlobSha1": "0d45e061d21b8d84095ba71b2a39a5c76e2686da",
+      "synthetic": true,
+      "sha256": "a5563045241b462989867ea7973cf08cf5a4684ed43d47e104de1f4964794d5d",
+      "sourceClipId": "s1-fall-04",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s2-adl-03-masked",
+      "subject": 2,
+      "path": "Subject 2/ADL/03.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Walking; removing dust from the bed using a pillow; and sleeping on the bed",
+      "authorClasses": "Sitting[5.6 to 7.4]; Sleeping[8 to 11]; Walking[0 to 4.6]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/03.mp4",
+      "gitBlobSha1": "47de4d6a2b02b984dbcafab95ca9be3e9850d832",
+      "synthetic": true,
+      "sha256": "df03bbbb1cb6c2fb7a91c61671e1722f1514a584bd226f7fa38b7f26767cd930",
+      "sourceClipId": "s2-adl-03",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s2-adl-12-masked",
+      "subject": 2,
+      "path": "Subject 2/ADL/12.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Going to bed and sleeping (belly facing downwards)",
+      "authorClasses": "Sleeping[3 to 7]; Standing[0 to 0.1]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s2-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/ADL/12.mp4",
+      "gitBlobSha1": "aa83cc15559687e49c40afad920949be7befa61d",
+      "synthetic": true,
+      "sha256": "24559694cceadbcf1bb34f217967c233e412b97e25f9dd9be3f733f4e16067df",
+      "sourceClipId": "s2-adl-12",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s2-fall-01-masked",
+      "subject": 2,
+      "path": "Subject 2/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Right side fall on the ground",
+      "authorClasses": "Falling (SW)[1.4 to 6]; Standing[0.4 to 1.2]",
+      "fallIntervalsSeconds": [
+        [
+          1.4,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/01.mp4",
+      "gitBlobSha1": "6f308a3873d5768ea81b932d45a521e520368592",
+      "synthetic": true,
+      "sha256": "0448c122dbfdffc423cc6e282cb54f60d801fc1c741de9aafca3f051db7c1abb",
+      "sourceClipId": "s2-fall-01",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s2-fall-06-masked",
+      "subject": 2,
+      "path": "Subject 2/Fall/06.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Walking while seeing the mobile phone then fall backward (left hand not fully in the frame)",
+      "authorClasses": "Falling (BW)[2.1 to 6]; Walking[0 to 1.9]",
+      "fallIntervalsSeconds": [
+        [
+          2.1,
+          6.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s2-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%202/Fall/06.mp4",
+      "gitBlobSha1": "97383ac778d02479de3cc24db9b69ff0c6849584",
+      "synthetic": true,
+      "sha256": "96d7b3948ba6ab7cf5cff2ee6623d277e8c7ed24cc4fa37b591cbc00aba264d5",
+      "sourceClipId": "s2-fall-06",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s3-adl-03-masked",
+      "subject": 3,
+      "path": "Subject 3/ADL/03.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Getting up from the sleeping position from the bed; Putting a mask on the face; then walking",
+      "authorClasses": "Sitting[3 to 7.4]; Sleeping[0 to 1]; Standing[7.6 to 8.4]; Walking[8.5 to 9]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/03.mp4",
+      "gitBlobSha1": "2837ecbb2ea84ccbbb78edcffe81778c8fa7bbe9",
+      "synthetic": true,
+      "sha256": "f587753621be201cf3a4f00521d99e7869471de47df3d73ec2270efb4bdd0d76",
+      "sourceClipId": "s3-adl-03",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s3-adl-08-masked",
+      "subject": 3,
+      "path": "Subject 3/ADL/08.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Sitting to sleeping on the floor",
+      "authorClasses": "Sitting[0 to 0.8]; Sleeping[0.8 to 4]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s3-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/ADL/08.mp4",
+      "gitBlobSha1": "a38dca4aed2a27d930354beeb7d36911a7b8dd55",
+      "synthetic": true,
+      "sha256": "b383bb83a22b286cfc65fdd934137ee8b29e84aef7be0b540271d7c69d10fa8b",
+      "sourceClipId": "s3-adl-08",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s3-fall-01-masked",
+      "subject": 3,
+      "path": "Subject 3/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "falling forward",
+      "authorClasses": "Fall (FW)[0 to 3]",
+      "fallIntervalsSeconds": [
+        [
+          0.0,
+          3.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/01.mp4",
+      "gitBlobSha1": "63849f8c776ba8197a5df16f9e900bd97e9214be",
+      "synthetic": true,
+      "sha256": "89ed574427ac26e03bc951a43fd98bd9e57cf85d55335fa359b0632050365864",
+      "sourceClipId": "s3-fall-01",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s3-fall-05-masked",
+      "subject": 3,
+      "path": "Subject 3/Fall/05.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Falling slowly from standing position to the floor",
+      "authorClasses": "Falling (BW)[3.2 to 10]; Standing[0 to 3]",
+      "fallIntervalsSeconds": [
+        [
+          3.2,
+          10.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s3-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%203/Fall/05.mp4",
+      "gitBlobSha1": "1663613e3e0f00c3d3e3cf705ef5745223cdf313",
+      "synthetic": true,
+      "sha256": "efbb2c6c4721df503426918056b5ed3f233f77b55595b70dce9f9d68c48e650f",
+      "sourceClipId": "s3-fall-05",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s4-adl-08-masked",
+      "subject": 4,
+      "path": "Subject 4/ADL/08.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Sleeping to sitting; putting on the goggles and drinking water",
+      "authorClasses": "Drinking[8.5 to 12]; Sitting[2.1 to 12]; Sleeping[0 to 1.1]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/08.mp4",
+      "gitBlobSha1": "e8b9a27b55f83f2e23e43169c1e852975a119de2",
+      "synthetic": true,
+      "sha256": "b56a914572559ea75b58eea722fa483d52092b2ad35e3000708f27b04adb1b8f",
+      "sourceClipId": "s4-adl-08",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s4-adl-10-masked",
+      "subject": 4,
+      "path": "Subject 4/ADL/10.mp4",
+      "targetFall": false,
+      "activityTags": [
+        "normal_activity",
+        "lying_down",
+        "synthetic_occlusion"
+      ],
+      "description": "Walking then sleeping on the bed after removing the goggles",
+      "authorClasses": "Sleeping[4.3 to 12]; Walking[0 to 1.4]",
+      "fallIntervalsSeconds": [],
+      "labelSource": "gmd-labels/s4-ADL.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/ADL/10.mp4",
+      "gitBlobSha1": "dd792111af6642e96d831be0adcaea21dfaf8492",
+      "synthetic": true,
+      "sha256": "9547a6408eeeca6da339b111cf6d3112129ef02105941d7f1c1051c12bb9f849",
+      "sourceClipId": "s4-adl-10",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s4-fall-01-masked",
+      "subject": 4,
+      "path": "Subject 4/Fall/01.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Standing on the bed to falling (LS) on the bed",
+      "authorClasses": "Falling (SW)[1.8 to 4]; Standing[0 to 1.5]",
+      "fallIntervalsSeconds": [
+        [
+          1.8,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/01.mp4",
+      "gitBlobSha1": "8765c6ffe2c26e5cabcaf828e0a3d58e972a7fb3",
+      "synthetic": true,
+      "sha256": "be235fef9bda633f5f63ccbc28c1dbb6c0138728c5b1696d86f7a6e0c66f4516",
+      "sourceClipId": "s4-fall-01",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    },
+    {
+      "id": "s4-fall-04-masked",
+      "subject": 4,
+      "path": "Subject 4/Fall/04.mp4",
+      "targetFall": true,
+      "activityTags": [
+        "fall",
+        "synthetic_occlusion"
+      ],
+      "description": "Walking then falling (forward) view 2",
+      "authorClasses": "Falling (FW)[1.2 to 4]",
+      "fallIntervalsSeconds": [
+        [
+          1.2,
+          4.0
+        ]
+      ],
+      "labelSource": "gmd-labels/s4-Fall.csv",
+      "sourceUrl": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/5abac7693229900cf80f722e878fbb119211fc1c/Subject%204/Fall/04.mp4",
+      "gitBlobSha1": "2a220e381a4f59c315623c0c4ff3b28974c52757",
+      "synthetic": true,
+      "sha256": "76d5150ef358dd6c6b6eabe6df75dd866d56049fb5e1a3b471f1bfb5c2e292c2",
+      "sourceClipId": "s4-fall-04",
+      "maskNormalizedXYXY": [
+        0.35,
+        0.35,
+        0.65,
+        0.85
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements-mqtt.txt /app/
+RUN pip install --no-cache-dir -r requirements-mqtt.txt
+COPY mqtt_edge.py mqtt_workflow.py mqtt_dashboard.py mqtt_feedback.py edge_runtime.py observation_guard.py edge_ai.py observation_validation.py workflow_engine.py /app/
+COPY device_agent /app/device_agent
+COPY knowledge /app/knowledge
+COPY demo_frontend /app/demo_frontend
+RUN useradd --uid 10001 --create-home care && mkdir /state && chown care:care /state
+USER care
+ENTRYPOINT ["python", "-u", "mqtt_edge.py"]
+CMD ["edge", "--node", "container-edge", "--db", "/state/edge.sqlite"]

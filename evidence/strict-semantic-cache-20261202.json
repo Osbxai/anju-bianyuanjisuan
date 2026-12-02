@@ -1,0 +1,13 @@
+{
+  "realSemanticCache": "passed",
+  "model": "BAAI/bge-small-zh-v1.5",
+  "modelSha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+  "dimensions": 512,
+  "lexicalSimilarity": 0.6666666666666666,
+  "cosineSimilarity": 0.9752860647812226,
+  "semanticThreshold": 0.9,
+  "requiredMargin": 0.03,
+  "crossScopeRejected": true,
+  "operatorConfigModified": false,
+  "inputTextPersisted": false
+}

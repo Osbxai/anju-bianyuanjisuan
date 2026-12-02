@@ -1,0 +1,14 @@
+{
+  "release": "passed",
+  "artifact": "edge-eldercare.pyz",
+  "version": "0.5.1",
+  "sha256Verified": true,
+  "resourceHashesVerified": true,
+  "realMqtt": true,
+  "virtualSdk": true,
+  "workflowReceipt": "succeeded",
+  "crudAuthTimersProbes": true,
+  "physicalExecutionVerified": false,
+  "artifactSha256": "ed7d30d218b6de4e476c7ef2a9102898b5574a70e75aa6f432c20bf4388e018f",
+  "broker": "isolated amqtt TCP"
+}

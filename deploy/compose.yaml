@@ -1,0 +1,14 @@
+# Local classroom broker.
+services:
+  emqx:
+    image: emqx/emqx:5.8.8
+    restart: unless-stopped
+    ports:
+      - "${EMQX_BIND_IP:-127.0.0.1}:${EMQX_MQTT_PORT:-1883}:1883"
+      - "127.0.0.1:${EMQX_DASHBOARD_PORT:-18083}:18083"
+    volumes:
+      - emqx-data:/opt/emqx/data
+      - emqx-log:/opt/emqx/log
+volumes:
+  emqx-data:
+  emqx-log:

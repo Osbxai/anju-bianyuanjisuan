@@ -1,0 +1,112 @@
+{
+  "version": "2026-11-02.2",
+  "action_policies": {
+    "normal_archive": [
+      "record_incident"
+    ],
+    "smoke_alert": [
+      "record_incident",
+      "start_alarm",
+      "evacuation_prompt",
+      "notify_caregiver"
+    ],
+    "await_response": [
+      "turn_on_light",
+      "speak"
+    ],
+    "acknowledged_followup": [
+      "record_incident",
+      "followup_note"
+    ],
+    "persistent_risk": [
+      "record_incident",
+      "notify_caregiver",
+      "followup_note"
+    ],
+    "escalate": [
+      "record_incident",
+      "start_alarm",
+      "notify_caregiver"
+    ],
+    "observation_unavailable": [
+      "record_incident",
+      "local_fallback"
+    ],
+    "response_unavailable": [
+      "record_incident",
+      "local_fallback"
+    ]
+  },
+  "failure_policies": {
+    "notify_caregiver": [
+      "start_alarm",
+      "local_fallback"
+    ],
+    "turn_on_light": [
+      "speak",
+      "local_fallback"
+    ],
+    "start_alarm": [
+      "notify_caregiver",
+      "local_fallback"
+    ]
+  },
+  "scope": "居家异常事件课程原型，非医疗诊断；时间和阈值是课程实验参数",
+  "entries": [
+    {
+      "id": "KB-FALL-01",
+      "topic": "fall",
+      "title": "疑似跌倒复核与照护联络",
+      "source": "CDC STEADI",
+      "url": "https://www.cdc.gov/steadi/about/index.html",
+      "source_summary": "STEADI 强调筛查、评估与干预。",
+      "implementation_note": "以下回应分支和超时是课程设计，并非 CDC 紧急救援指南。",
+      "workflow": "verify_response",
+      "safe_response": "acknowledged_followup",
+      "no_response": "escalate",
+      "timeout_seconds": 2
+    },
+    {
+      "id": "KB-INACTIVE-01",
+      "topic": "inactivity",
+      "title": "静止事件的上下文复核",
+      "source": "课程自定义照护工作流",
+      "url": null,
+      "source_summary": "静止特征不足以确认异常，应结合回应和情境复核。",
+      "implementation_note": "课堂模拟规则，未经临床验证。",
+      "workflow": "verify_response",
+      "safe_response": "acknowledged_followup",
+      "no_response": "escalate",
+      "timeout_seconds": 2
+    },
+    {
+      "id": "KB-SMOKE-01",
+      "topic": "smoke",
+      "title": "烟雾报警与撤离提示",
+      "source": "NFPA Escape Planning",
+      "url": "https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Safety-tip-sheets/EscapePlanningSafetyTips.pdf",
+      "source_summary": "烟雾报警响起时离开并留在室外。",
+      "implementation_note": "高烟雾特征触发报警及撤离提示；自动开通风不属于本条处置。置信度阈值为课程参数。",
+      "workflow": "immediate_alert"
+    },
+    {
+      "id": "KB-NORMAL-01",
+      "topic": "normal",
+      "title": "正常观测归档",
+      "source": "课程自定义运行策略",
+      "url": null,
+      "source_summary": "低风险事件记录摘要，继续监测。",
+      "workflow": "record_only"
+    },
+    {
+      "id": "KB-INPUT-FAULT-01",
+      "topic": "observation_fault",
+      "title": "观测不可用：停止健康状态判断并登记检查",
+      "source": "课程自定义设备故障流程",
+      "url": null,
+      "source_summary": "无法观测不等于正常，不输出风险分数或安全结论。",
+      "implementation_note": "仅登记本地待处理事项；不代表已通知家属或已恢复设备。",
+      "workflow": "observation_fault"
+    }
+  ]
+}

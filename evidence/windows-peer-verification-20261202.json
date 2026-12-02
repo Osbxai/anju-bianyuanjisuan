@@ -1,0 +1,14 @@
+{
+  "source": "User relayed peer confirmation with screenshot",
+  "peerConfirmedPassed": true,
+  "directlyVisible": [
+    "Loading configuration",
+    "Starting gateway",
+    "HTTP listening 127.0.0.1:3000",
+    "Gateway ready",
+    "MQTT connected"
+  ],
+  "platform": "Windows",
+  "screenshot": "evidence/windows-peer-startup.png",
+  "independentNativeVersionAndManifestCheck": false
+}

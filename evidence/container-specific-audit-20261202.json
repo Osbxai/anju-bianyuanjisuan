@@ -1,0 +1,7 @@
+{
+  "postgresIntegration": "passed",
+  "twoHourTerminalRecordsDeleted": true,
+  "queuedAndRunningPreserved": true,
+  "temporaryContainer": true,
+  "privateRuntimeUntouched": true
+}

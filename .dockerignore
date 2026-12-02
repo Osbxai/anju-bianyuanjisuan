@@ -1,0 +1,17 @@
+.venv
+.git
+runs
+**/__pycache__
+*.sqlite*
+.env*
+*.png
+*.doc*
+*.ppt*
+.venv-vision
+dist
+开发指南
+models
+
+.device_agent/
+
+node_modules/

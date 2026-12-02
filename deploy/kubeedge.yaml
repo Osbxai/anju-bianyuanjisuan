@@ -1,0 +1,70 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: eldercare-course
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: edge-care
+  namespace: eldercare-course
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: edge-care
+  template:
+    metadata:
+      labels:
+        app: edge-care
+    spec:
+      automountServiceAccountToken: false
+      nodeSelector:
+        node-role.kubernetes.io/edge: ""
+        kubernetes.io/hostname: edge-docker-01
+        # Node-local SQLite state must stay on the same course edge node.
+      securityContext:
+        fsGroup: 10001
+      initContainers:
+        - name: prepare-state
+          image: edge-eldercare-mqtt:course
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-c", "import os; os.chown('/state', 10001, 10001); os.chmod('/state', 0o750)"]
+          securityContext:
+            runAsUser: 0
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+              add: ["CHOWN", "FOWNER"]
+          volumeMounts:
+            - name: state
+              mountPath: /state
+      containers:
+        - name: broker
+          image: emqx/emqx:5.8.8
+          imagePullPolicy: IfNotPresent
+          readinessProbe:
+            tcpSocket:
+              port: 1883
+            periodSeconds: 5
+        - name: inference
+          image: edge-eldercare-mqtt:course
+          imagePullPolicy: IfNotPresent
+          args: ["edge", "--host", "127.0.0.1", "--node", "edge-inference", "--db", "/state/edge.sqlite"]
+          volumeMounts:
+            - name: state
+              mountPath: /state
+        - name: actuator
+          image: edge-eldercare-mqtt:course
+          imagePullPolicy: IfNotPresent
+          args: ["actuator", "--host", "127.0.0.1", "--node", "edge-actuator", "--db", "/state/actuator.sqlite"]
+          volumeMounts:
+            - name: state
+              mountPath: /state
+      volumes:
+        - name: state
+          hostPath:
+            path: /var/lib/edge-eldercare
+            type: DirectoryOrCreate

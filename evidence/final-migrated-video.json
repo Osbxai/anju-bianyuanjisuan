@@ -1,0 +1,520 @@
+{
+  "status": "passed",
+  "checks": {
+    "openedIncident": true,
+    "successfulVirtualReceipt": true,
+    "observationFault": true
+  },
+  "videoSha256": "05f1d2fc7c3a09d8b62f0feb38e2e2817b18b003b981c28a3db30095bd3bede0",
+  "sourceName": "fall-demo.mp4",
+  "sampleCount": 65,
+  "sampleFps": null,
+  "visionPreparation": {
+    "ready": true,
+    "warmupMs": 13269.19,
+    "observationPublished": false
+  },
+  "browser": {
+    "actualBrowser": true,
+    "inferenceFixture": false,
+    "inputCanvasMaxWidth": 640,
+    "jpegQuality": 0.75,
+    "pageErrors": [],
+    "completedPlayback": true,
+    "nativePlayback": true
+  },
+  "postures": {
+    "upright": 41,
+    "horizontal": 14,
+    "unknown": 10
+  },
+  "samples": [
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 18.46,
+      "observedAt": 1796173376.837287,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 19.54,
+      "observedAt": 1796173376.9294379,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 19.2,
+      "observedAt": 1796173377.0288131,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 20.34,
+      "observedAt": 1796173377.130888,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.19,
+      "observedAt": 1796173377.231782,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.73,
+      "observedAt": 1796173377.3324108,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.6,
+      "observedAt": 1796173377.432273,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.72,
+      "observedAt": 1796173377.5325608,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 23.05,
+      "observedAt": 1796173377.633607,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.65,
+      "observedAt": 1796173377.733204,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.14,
+      "observedAt": 1796173377.831572,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 20.96,
+      "observedAt": 1796173377.931027,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 20.32,
+      "observedAt": 1796173378.030568,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.19,
+      "observedAt": 1796173378.132942,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.51,
+      "observedAt": 1796173378.233234,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 23.09,
+      "observedAt": 1796173378.3338938,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 20.85,
+      "observedAt": 1796173378.4317598,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.09,
+      "observedAt": 1796173378.5317602,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.36,
+      "observedAt": 1796173378.6319082,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.93,
+      "observedAt": 1796173378.732468,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.03,
+      "observedAt": 1796173378.836254,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.27,
+      "observedAt": 1796173378.934816,
+      "consecutiveHorizontal": 1
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 19.08,
+      "observedAt": 1796173379.0304399,
+      "consecutiveHorizontal": 2
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 20.5,
+      "observedAt": 1796173379.131444,
+      "consecutiveHorizontal": 3
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 20.8,
+      "observedAt": 1796173379.23375,
+      "consecutiveHorizontal": 4
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 23.28,
+      "observedAt": 1796173379.335818,
+      "consecutiveHorizontal": 5
+    },
+    {
+      "posture": "horizontal",
+      "people": 1,
+      "inferenceMs": 21.31,
+      "observedAt": 1796173379.434836,
+      "consecutiveHorizontal": 6
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.81,
+      "observedAt": 1796173379.5361888,
+      "consecutiveHorizontal": 7
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.81,
+      "observedAt": 1796173379.63567,
+      "consecutiveHorizontal": 8
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.69,
+      "observedAt": 1796173379.736524,
+      "consecutiveHorizontal": 9
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 22.1,
+      "observedAt": 1796173379.849356,
+      "consecutiveHorizontal": 10
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.72,
+      "observedAt": 1796173379.9491782,
+      "consecutiveHorizontal": 11
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.11,
+      "observedAt": 1796173380.047434,
+      "consecutiveHorizontal": 12
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.8,
+      "observedAt": 1796173380.149111,
+      "consecutiveHorizontal": 13
+    },
+    {
+      "posture": "horizontal",
+      "people": 2,
+      "inferenceMs": 21.4,
+      "observedAt": 1796173380.2476952,
+      "consecutiveHorizontal": 14
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.81,
+      "observedAt": 1796173380.3492138,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.65,
+      "observedAt": 1796173380.448905,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.93,
+      "observedAt": 1796173380.548751,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.11,
+      "observedAt": 1796173380.648572,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.81,
+      "observedAt": 1796173380.7483819,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.61,
+      "observedAt": 1796173380.8489048,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 22.58,
+      "observedAt": 1796173380.94979,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 19.47,
+      "observedAt": 1796173381.0465019,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 21.0,
+      "observedAt": 1796173381.148392,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 22.09,
+      "observedAt": 1796173381.2493749,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 22.08,
+      "observedAt": 1796173381.349498,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 22.33,
+      "observedAt": 1796173381.44969,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 21.7,
+      "observedAt": 1796173381.549005,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 21.5,
+      "observedAt": 1796173381.648841,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 22.62,
+      "observedAt": 1796173381.749866,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 21.69,
+      "observedAt": 1796173381.8484118,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 21.55,
+      "observedAt": 1796173381.947955,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 3,
+      "inferenceMs": 20.16,
+      "observedAt": 1796173382.0470378,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 1,
+      "inferenceMs": 20.96,
+      "observedAt": 1796173382.147988,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.92,
+      "observedAt": 1796173382.248725,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.86,
+      "observedAt": 1796173382.348833,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 2,
+      "inferenceMs": 20.48,
+      "observedAt": 1796173382.44733,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "upright",
+      "people": 2,
+      "inferenceMs": 21.37,
+      "observedAt": 1796173382.5475368,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.9,
+      "observedAt": 1796173382.6489642,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 22.17,
+      "observedAt": 1796173382.748863,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.74,
+      "observedAt": 1796173382.848042,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 22.55,
+      "observedAt": 1796173382.949485,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.01,
+      "observedAt": 1796173383.0471082,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 21.35,
+      "observedAt": 1796173383.1474712,
+      "consecutiveHorizontal": 0
+    },
+    {
+      "posture": "unknown",
+      "people": 1,
+      "inferenceMs": 24.13,
+      "observedAt": 1796173383.250893,
+      "consecutiveHorizontal": 0
+    }
+  ],
+  "openedEvents": 1,
+  "transitions": [
+    {
+      "event_id": "fa6242b1ae1d480da1aa268721fc8806",
+      "transition": "observation_fault"
+    },
+    {
+      "event_id": "f503fdedffd94136a77b530e5410e2d6",
+      "transition": "opened"
+    },
+    {
+      "event_id": "f503fdedffd94136a77b530e5410e2d6",
+      "transition": "await_response"
+    },
+    {
+      "event_id": "f503fdedffd94136a77b530e5410e2d6",
+      "transition": "observation_fault"
+    }
+  ],
+  "successfulVirtualReceipts": 4,
+  "receiptTools": [
+    "local_fallback",
+    "record_incident",
+    "speak",
+    "turn_on_light"
+  ],
+  "rawFramesSaved": false,
+  "physicalExecutionVerified": false,
+  "remoteModelInvoked": false,
+  "imMessagesSent": 0,
+  "operatorStateModified": false,
+  "scope": "Real browser video import and native playback -> 640px canvas JPEG -> actual CPU YOLO -> isolated amqtt TCP -> edge state machine -> virtual receipts. No inference fixture. Not accuracy, KubeEdge, cloud LLM or physical execution certification."
+}

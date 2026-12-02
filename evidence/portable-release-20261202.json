@@ -1,0 +1,1 @@
+{"release": "passed", "artifact": "edge-eldercare.pyz", "version": "0.5.1", "sha256Verified": true, "resourceHashesVerified": true, "realMqtt": true, "virtualSdk": true, "workflowReceipt": "succeeded", "crudAuthTimersProbes": true, "physicalExecutionVerified": false}

@@ -1,0 +1,321 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cloud": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "worker": {
+          "type": "boolean"
+        }
+      }
+    },
+    "mqtt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "brokerUrl": {
+          "type": "string",
+          "minLength": 1,
+          "urlSchemes": [
+            "mqtt",
+            "mqtts"
+          ]
+        },
+        "wsUrl": {
+          "type": "string",
+          "urlSchemes": [
+            "ws",
+            "wss"
+          ]
+        },
+        "clientId": {
+          "type": "string"
+        },
+        "keepAliveSeconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "autoReconnect": {
+          "type": "boolean"
+        },
+        "reconnectPeriodMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cleanStart": {
+          "type": "boolean"
+        }
+      }
+    },
+    "models": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "agent": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "provider": {
+              "type": "string",
+              "enum": [
+                "openai",
+                "anthropic",
+                "volcengine",
+                "dashscope",
+                "openai-compatible"
+              ]
+            },
+            "baseUrl": {
+              "type": "string",
+              "urlSchemes": [
+                "http",
+                "https"
+              ]
+            },
+            "model": {
+              "type": "string"
+            },
+            "apiKey": {
+              "type": "string"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "maxTokens": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "maxIterations": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 40
+            }
+          }
+        },
+        "vision": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "provider": {
+              "type": "string",
+              "enum": [
+                "openai",
+                "anthropic",
+                "volcengine",
+                "dashscope",
+                "openai-compatible"
+              ]
+            },
+            "baseUrl": {
+              "type": "string",
+              "urlSchemes": [
+                "http",
+                "https"
+              ]
+            },
+            "model": {
+              "type": "string"
+            },
+            "apiKey": {
+              "type": "string"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "maxTokens": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "decision": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "provider": {
+              "type": "string",
+              "enum": [
+                "openai",
+                "anthropic",
+                "volcengine",
+                "dashscope",
+                "openai-compatible"
+              ]
+            },
+            "baseUrl": {
+              "type": "string",
+              "urlSchemes": [
+                "http",
+                "https"
+              ]
+            },
+            "model": {
+              "type": "string"
+            },
+            "apiKey": {
+              "type": "string"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "maxTokens": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      }
+    },
+    "iotPlatform": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "providerId": {
+          "type": "string",
+          "enum": [
+            "default"
+          ]
+        },
+        "config": {
+          "type": "object"
+        }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "cacheEnabled": {
+          "type": "boolean"
+        },
+        "fastStatusEnabled": {
+          "type": "boolean"
+        },
+        "semanticCacheEnabled": {
+          "type": "boolean"
+        },
+        "embedding": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "baseUrl": {
+              "type": "string",
+              "urlSchemes": [
+                "http",
+                "https"
+              ]
+            },
+            "model": {
+              "type": "string"
+            },
+            "apiKey": {
+              "type": "string"
+            }
+          }
+        },
+        "provider": {
+          "type": "string",
+          "enum": [
+            "browser",
+            "local-whisper"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "modelCache": {
+          "type": "string"
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        }
+      }
+    },
+    "im": {
+      "type": "object"
+    },
+    "logging": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "debug",
+            "info",
+            "warn",
+            "error"
+          ]
+        }
+      }
+    },
+    "aiCredits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "monthlyTokenLimit": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "inputRatePerMillion": {
+          "type": "number",
+          "minimum": 0
+        },
+        "outputRatePerMillion": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "writeFile": {
+          "type": "boolean"
+        },
+        "executeCommand": {
+          "type": "boolean"
+        },
+        "toolEditorMutations": {
+          "type": "boolean"
+        },
+        "workspaceRoot": {
+          "type": "string"
+        },
+        "commandAllowlist": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

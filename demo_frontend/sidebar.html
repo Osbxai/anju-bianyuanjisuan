@@ -1,0 +1,16 @@
+<aside class="sidebar"><a href="/#overview" class="brand"><svg><use href="/icons.svg#home-heart"/></svg><span>安居 <small>EDGE CARE</small></span></a><nav aria-label="工作台导航"><a data-page="monitor" href="/#overview"><svg><use href="/icons.svg#layout-dashboard"/></svg>实时监测</a><a href="/#events"><svg><use href="/icons.svg#list-details"/></svg>事件记录</a><a href="/#devices"><svg><use href="/icons.svg#server"/></svg>设备节点</a><a data-page="manage" href="/manage" hidden></a><a data-page="voice" href="/workspace/voice"><svg><use href="/icons.svg#microphone"/></svg>语音助手</a><a data-page="logs" href="/workspace/logs"><svg><use href="/icons.svg#list-details"/></svg>运行日志</a><a href="/workspace/create"><svg><use href="/icons.svg#box"/></svg>产品与设备</a><a href="/workspace/workflows"><svg><use href="/icons.svg#git-branch"/></svg>工作流</a><a href="/workspace/schedules"><svg><use href="/icons.svg#clock"/></svg>定时任务</a><a href="/workspace/a2a"><svg><use href="/icons.svg#users"/></svg>Agent 协作</a><a href="/workspace/settings"><svg><use href="/icons.svg#settings"/></svg>模型与权限</a><a href="/workspace/about"><svg><use href="/icons.svg#info-circle"/></svg>关于与诊断</a><form method="post" action="/api/auth/logout"><button><svg><use href="/icons.svg#logout"/></svg>退出登录</button></form></nav><div class="sidebar-bottom"><svg><use href="/icons.svg#shield-check"/></svg><div>本地分析，按需联动<small>原始画面不经 MQTT 上传</small></div></div><p class="footnote">课程原型 · 非医疗诊断系统</p></aside><script>
+(()=>{
+ const preference=localStorage.getItem('edge-care-theme') || 'system';
+ const media=matchMedia('(prefers-color-scheme: dark)');
+ const apply=value=>document.documentElement.dataset.theme=value==='system'?(media.matches?'dark':'light'):value;
+ const label=document.createElement('label');label.textContent='显示主题';
+ const select=document.createElement('select');select.setAttribute('aria-label','显示主题');
+ for(const [value,text] of [['system','跟随系统'],['light','浅色'],['dark','深色']]) select.add(new Option(text,value));
+ select.value=preference;
+ select.onchange=()=>{localStorage.setItem('edge-care-theme',select.value);apply(select.value);};
+ media.addEventListener('change',()=>{if(select.value==='system')apply('system');});
+ label.append(select);document.querySelector('.sidebar nav').append(label);apply(preference);
+ const links=document.querySelectorAll('.sidebar nav a[href]');
+ links.forEach(a=>{if(a.getAttribute('href')===location.pathname)a.classList.add('active');});
+})();
+</script>

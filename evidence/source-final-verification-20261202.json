@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "scope": "source functionality; editor formatting excluded by user",
+  "pythonTests": 242,
+  "pythonStatus": "passed",
+  "httpRequests": 85,
+  "httpStatus": "passed",
+  "fullIntegrationEvidence": "full-acceptance-current-20261202.json",
+  "archive": "release/安居边缘AI-最终源码-20261202.zip",
+  "archiveSha256": "f87ddba99635e6f863e0b8f92eb26ebebe066e1457ff5ca5bb731ca2ae6a4717",
+  "gatewayHealth": "ok",
+  "mqttConnected": true,
+  "operatorStateModifiedByTests": false
+}

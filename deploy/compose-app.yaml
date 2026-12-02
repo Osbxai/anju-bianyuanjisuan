@@ -1,0 +1,24 @@
+# Use together with compose.yaml. Edge and actuator use distinct durable volumes.
+services:
+  edge:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.mqtt
+    image: edge-eldercare-mqtt:local
+    command: [edge, --host, emqx, --node, container-edge, --db, /state/edge.sqlite]
+    volumes:
+      - edge-state:/state
+    depends_on:
+      - emqx
+    restart: unless-stopped
+  actuator:
+    image: edge-eldercare-mqtt:local
+    command: [actuator, --host, emqx, --node, container-actuator, --db, /state/actuator.sqlite]
+    volumes:
+      - actuator-state:/state
+    depends_on:
+      - emqx
+    restart: unless-stopped
+volumes:
+  edge-state:
+  actuator-state:

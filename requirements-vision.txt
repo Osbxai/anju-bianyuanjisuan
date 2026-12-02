@@ -1,0 +1,10 @@
+# Optional CPU pose inference dependencies. Base MCP environment is unchanged.
+ultralytics>=8.3,<9
+cryptography>=46,<51
+
+# Optional local PCM speech provider (Whisper ASR); macOS TTS also requires ffmpeg.
+openai-whisper==20250625
+
+# Optional loopback semantic-cache embeddings; model weights are cached separately.
+transformers>=4.52,<5
+safetensors>=0.4,<1

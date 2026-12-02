@@ -1,0 +1,380 @@
+{
+  "status": "passed",
+  "videoSha256": "05f1d2fc7c3a09d8b62f0feb38e2e2817b18b003b981c28a3db30095bd3bede0",
+  "sourceName": "fall-demo.mp4",
+  "sampleCount": 65,
+  "sampleFps": 10,
+  "visionPreparation": {
+    "ready": true,
+    "warmupMs": 5701.61,
+    "observationPublished": false
+  },
+  "postures": {
+    "upright": 39,
+    "horizontal": 15,
+    "unknown": 11
+  },
+  "samples": [
+    {
+      "mediaSeconds": 0.0,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.1,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.2,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.3,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.4,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.5,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.6,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.7,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.8,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 0.9,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.0,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.1,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.2,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.3,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.4,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.5,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.6,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.7,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.8,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 1.9,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.0,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.1,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.2,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.3,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.4,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.5,
+      "posture": "horizontal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.6,
+      "posture": "horizontal",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 2.7,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.8,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 2.9,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.0,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.1,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.2,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.3,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.4,
+      "posture": "horizontal",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.5,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.6,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.7,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.8,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 3.9,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 4.0,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 4.1,
+      "posture": "upright",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 4.2,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.3,
+      "posture": "upright",
+      "people": 4
+    },
+    {
+      "mediaSeconds": 4.4,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.5,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.6,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.7,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.8,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 4.9,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 5.0,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 5.1,
+      "posture": "upright",
+      "people": 3
+    },
+    {
+      "mediaSeconds": 5.2,
+      "posture": "upright",
+      "people": 4
+    },
+    {
+      "mediaSeconds": 5.3,
+      "posture": "upright",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.4,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.5,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 5.6,
+      "posture": "unknown",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.7,
+      "posture": "unknown",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.8,
+      "posture": "unknown",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 5.9,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.0,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.1,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.2,
+      "posture": "unknown",
+      "people": 2
+    },
+    {
+      "mediaSeconds": 6.3,
+      "posture": "unknown",
+      "people": 1
+    },
+    {
+      "mediaSeconds": 6.4,
+      "posture": "unknown",
+      "people": 1
+    }
+  ],
+  "openedEvents": 1,
+  "transitions": [
+    {
+      "event_id": "18c8b420675a46f9913b58e920bcd434",
+      "transition": "observation_fault"
+    },
+    {
+      "event_id": "94d1387e4d044e189f77f0575baaac85",
+      "transition": "opened"
+    },
+    {
+      "event_id": "94d1387e4d044e189f77f0575baaac85",
+      "transition": "await_response"
+    },
+    {
+      "event_id": "94d1387e4d044e189f77f0575baaac85",
+      "transition": "resolved"
+    },
+    {
+      "event_id": "94d1387e4d044e189f77f0575baaac85",
+      "transition": "observation_fault"
+    }
+  ],
+  "successfulVirtualReceipts": 4,
+  "receiptTools": [
+    "local_fallback",
+    "record_incident",
+    "speak",
+    "turn_on_light"
+  ],
+  "rawFramesSaved": false,
+  "physicalExecutionVerified": false,
+  "remoteModelInvoked": false,
+  "imMessagesSent": 0,
+  "operatorStateModified": false,
+  "scope": "Real JPEG HTTP -> CPU YOLO -> real local amqtt TCP -> edge state machine -> virtual actuator receipts. scripts/demo.py startup and Ctrl+C cleanup also exercised. Processing-time replay; not original video timing, accuracy, KubeEdge or cloud LLM certification."
+}
