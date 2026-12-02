@@ -13,7 +13,7 @@ DIRS = {'device_agent', 'demo_frontend', 'apps', 'config', 'deploy', 'examples',
         'evidence', '开发指南', 'output'}
 SKIP = {'__pycache__', '.git', '.cache', '.pytest_cache', '.ruff_cache',
         'node_modules', '.venv', '.venv-vision', '.device_agent'}
-ROOT_FILES = {'README.md', '配置与验收清单.md', '项目整体说明.md', '验收对照.md', '源码运行说明.md', 'pyproject.toml', 'uv.lock',
+ROOT_FILES = {'README.md', '项目整体说明.md', '源码运行说明.md', '指南126条逐条核验报告.md', 'pyproject.toml', 'uv.lock',
               'package.json', 'bun.lock', 'tsconfig.json', 'biome.json',
               'requirements-mqtt.txt', 'requirements-vision.txt', '.dockerignore', '.gitignore'}
 
